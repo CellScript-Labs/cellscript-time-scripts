@@ -1,0 +1,146 @@
+[
+  {
+    "checker_accepted": true,
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "effects": {
+      "context_reads": [
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cell-data",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "cell-data",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "out-point",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "input"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 5072,
+    "elf_sha256": "81f17e92a01f3867cc7152ae6a7b00853b725635a1d50842007231ae3338ea91",
+    "plan_sha256": "04f3a3ae7a49258735f9aff66c06918b8935f720c67828492c6f7c18c5294c2e",
+    "program": "index-state-type",
+    "records": 22,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "1ac1f771f9f475e7a60ff9d1eb4d4d547682b0ca6a6f7be5f9244316934c5011",
+    "strict_issues": 0
+  },
+  {
+    "checker_accepted": true,
+    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "effects": {
+      "context_reads": [
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cell-data",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "since",
+          "source": {
+            "kind": "group-input"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "cell-data",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "group-output"
+          }
+        },
+        {
+          "access": "cardinality",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "input"
+          }
+        },
+        {
+          "access": "cell-data",
+          "source": {
+            "kind": "output"
+          }
+        },
+        {
+          "access": "type-script",
+          "source": {
+            "kind": "output"
+          }
+        }
+      ],
+      "lifecycle_ops": [],
+      "process_ops": []
+    },
+    "elf_bytes": 4616,
+    "elf_sha256": "069de61b5cc3e72128393be1ccb7abc38979f459b4020a59e2863f484e726833",
+    "plan_sha256": "2bc564aef2f45ff968c005719aebfabb090876081960834b160a3986e6db74d4",
+    "program": "info-type",
+    "records": 18,
+    "semantic_equivalence_claimed": false,
+    "source_sha256": "9570e337416681caf7e7e898cf9c81dcbf3da9dbc01ebf9dfda28c37763fec7a",
+    "strict_issues": 0
+  }
+]

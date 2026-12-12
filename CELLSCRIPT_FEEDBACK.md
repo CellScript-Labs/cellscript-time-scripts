@@ -1,0 +1,23 @@
+# CellScript feedback
+
+[Public revision](compiler.rev) `1f465296` and [development revision](research/admission/compiler.rev) `c4a998a8` have separate evidence. The issues below concern portability, interoperability and cost. The sampled verdicts agree.
+
+## TS-01 · High for a historical deployment · VM generation
+
+Run `./scripts/check.sh` followed by `./scripts/legacy-swap.sh`. Rust passes the 22 original cases. Direct replacement with the public Data2 ELFs passes zero on the historical VM. The old harness reports `InvalidPermission`, including cases that never reach the intended Type checks. The modern Data2 host passes all 22 on both programs. Deployment tools should report incompatible VM and ELF requirements before substitution. Preserve historical coverage alongside a modern comparison. No legacy backend is required for this new deployment.
+
+## TS-02 · Medium · Peak stack
+
+Run the [paired suite](tests/paired.rs) and inspect [group traces](docs/paired.json). A small state record and a no-argument entry should need little stack. Peak observed stack grows by 2,544 bytes for the index and 1,200 for info relative to Rust, even though every paired group costs fewer cycles. Compare frame allocation and the lifetimes of script views at fixed semantics. This cross-language result alone cannot attribute a compiler regression. The development replay emits identical ELFs.
+
+## TS-03 · High for signing integrations · Covered bytes
+
+Run [the signed checks](docs/SIGNED.md) and [development replay](research/admission/README.md). Replacing slot 1 without changing its commitment fails structural validation. Rebinding the commitment produces a distinct valid bundle with the same raw transaction hash. Reusing the signature fails with −31 on the system Lock. This is expected separation between structure and execution. Surface the signing coverage and stale signature status before dispatch. Keep both the extra-witness and empty-continuation cases for [#145](https://github.com/CellScript-Labs/CellScript/issues/145).
+
+## TS-04 · Medium · External transport and ownership
+
+The two Rust-only transactions execute successfully but both development modes require a CellScript artifact. The six mixed or native transactions materialize exactly. Removing the raw writer fails even for empty continuation bytes carried by the wallet. Two dependency aliases named `program` produce PB203, resolved here by distinct names. Retain collision detection. Consider a separate transport and external validation path with an explicit wallet packer for [#144](https://github.com/CellScript-Labs/CellScript/issues/144). Never invent an executing Type or claim that writing a slot proves authority over it.
+
+## TS-05 · Low · Type argument views and build hygiene
+
+[Origin checking](src/index-state-type.cell) requires a manual offset of 53, a 32-byte comparison and a four-byte little-endian index loop. [Info creation](src/info-type.cell) repeats the layout offset. A bounded Type-args view with exact length and endian-aware reads would simplify both and allow group-by-group cost checks. Keep raw access for external formats. Building the public CLI dependency also warns about deprecated `GenericArray::as_slice` at `src/cli/commands.rs:1402`. The locked project passes its own clippy checks. Prefer a slice reference on a compiler refresh.

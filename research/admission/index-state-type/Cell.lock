@@ -1,0 +1,20 @@
+version = 5
+schema = "cellscript-lock-v0.30-single-package-coordinate-v1"
+resolver_model = "single-package-coordinate-v1"
+
+[package]
+edition = "2027"
+name = "time-index-state-type"
+version = "0.1.0"
+source_hash = "45ad5ddb6e3114de3bb7aff5ce5180bba46190cab7ccf756874c1f7bccc4e514"
+compiler_requirement = "=0.33.0-alpha.2"
+resolver_compiler_version = "0.33.0-alpha.2"
+
+[root]
+manifest_digest = "sha256:8929c3e92a233662d5dc724c4f0cd57046dc6f279aaac68063a0293bcf364c53"
+
+[dependencies]
+
+[environments.dev]
+chain_id = "ckb_integration_test"
+genesis_hash = "0xb1308c5915db1ae2ed1511f83daf95224bbdef11e226d7054b5720b9efee90d5"

@@ -18,7 +18,7 @@ Both actions take zero entry arguments. Ordinary wallet witnesses, empty continu
 
 ## Reproduce
 
-Use x86-64 Linux, Git, Bash, GNU utilities, rustup, Clang, LLVM, libclang, a C++ toolchain, Make, Perl and pkg-config. Run from a checkout without spaces in its path. The commands fetch pinned sources and build the Rust references locally.
+Use x86-64 Linux, Git, Bash, GNU utilities, curl, tar, xz, rustup, Clang, LLVM, libclang, a C++ toolchain, Make, Perl and pkg-config. Run from a checkout without spaces in its path. The commands fetch Zig 0.14.1 with a SHA-256 check and pinned sources and build the Rust references locally.
 
 ```bash
 rustup toolchain install 1.97.1 --profile minimal --component rustfmt,clippy,llvm-tools-preview

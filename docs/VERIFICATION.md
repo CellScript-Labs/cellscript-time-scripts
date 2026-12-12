@@ -4,7 +4,7 @@
 
 The [pinned Rust source](https://github.com/nervina-labs/ckb-time-scripts/tree/b76c7913a92e98bec880edacb20cec932a50c870) includes the March 2021 change to info creation. The [provenance notes](../NOTICE.md) describe the earlier rule. All four programs in this study are freshly built. No production OutPoint or permission to migrate existing Cells is inferred from a matching byte layout.
 
-[Reference construction](../scripts/reference.sh) vendors the upstream lock with Cargo 1.97.1 for a frozen nightly-2020-09-28 guest build. It applies Capsule 0.4.3 release flags, maps the vendor path to `/vendor`, removes the non-loadable comment and architecture attribute sections with pinned LLVM tools and applies the pinned CKB binary patcher. The [reference digests](oracle.sha256) bind those exact release files. The [legacy host](../scripts/legacy.sh) uses Rust 1.74.0 with isolated OpenSSL and two C++ header includes. These are historical host dependencies.
+[Reference construction](../scripts/reference.sh) vendors the upstream lock with Cargo 1.97.1 for a frozen nightly-2020-09-28 guest build. It applies Capsule 0.4.3 release flags, maps the vendor path to `/vendor`, removes the non-loadable comment and architecture attribute sections with pinned LLVM tools and applies the pinned CKB binary patcher. The [reference digests](oracle.sha256) bind those exact release files. The pinned [Zig 0.14.1](../scripts/zig.sh) compiler and archiver assemble the syscall bridge and compile the C routines inside ckb-std. Two clean builds under different paths reproduced both ELF digests. The [first build](https://github.com/CellScript-Labs/cellscript-time-scripts/tree/8982ad9759a44921f72b99a5fb2ec47d1660f22e) used host Clang 23. Its Rust binaries differed on a clean runner. The pinned build repeats the entire experiment with new signatures. All 86 CellScript VM records are identical across the two builds and every Rust group verdict and exit is unchanged. The Rust cycle sums rose by 23,450 and 18,067 respectively. This difference comes from the reference toolchain. The [legacy host](../scripts/legacy.sh) uses Rust 1.74.0 with isolated OpenSSL and two C++ header includes. These are historical host dependencies.
 
 | Exercise | Rust | CellScript |
 | --- | ---: | ---: |
@@ -33,8 +33,8 @@ Each column gives Rust followed by CellScript. Cycles are summed over the same s
 
 | Program | Group cycles | ELF bytes | Stack bytes | Touched bytes | Code Cell CKB |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Index | 1,924,633 → 681,475 | 21,120 → 5,072 | 1,888 → 4,432 | 561,152 → 20,480 | 21,181 → 5,133 |
-| Info | 1,506,016 → 564,156 | 21,120 → 4,616 | 1,936 → 3,136 | 561,152 → 16,384 | 21,181 → 4,677 |
+| Index | 1,948,083 → 681,475 | 21,120 → 5,072 | 1,888 → 4,432 | 561,152 → 20,480 | 21,181 → 5,133 |
+| Info | 1,524,083 → 564,156 | 21,120 → 4,616 | 1,936 → 3,136 | 561,152 → 16,384 | 21,181 → 4,677 |
 
 All 92 selected groups used fewer cycles. Both native programs used more peak stack. Each instruction trace must agree with the authoritative cycle count and program digest. Occupied capacity assumes a code Cell with a 20-byte Lock argument and no Type. Actual deployment funding is independent. The [signed trials](SIGNED.md) include signature costs and a different transaction shape.
 

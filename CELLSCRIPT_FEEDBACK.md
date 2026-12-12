@@ -21,3 +21,7 @@ The two Rust-only transactions execute successfully but both development modes r
 ## TS-05 · Low · Type argument views and build hygiene
 
 [Origin checking](src/index-state-type.cell) requires a manual offset of 53, a 32-byte comparison and a four-byte little-endian index loop. [Info creation](src/info-type.cell) repeats the layout offset. A bounded Type-args view with exact length and endian-aware reads would simplify both and allow group-by-group cost checks. Keep raw access for external formats. Building the public CLI dependency also warns about deprecated `GenericArray::as_slice` at `src/cli/commands.rs:1402`. The locked project passes its own clippy checks. Prefer a slice reference on a compiler refresh.
+
+## TS-06 · Medium for reproducibility · Reference toolchain
+
+The initial [CI run](https://github.com/CellScript-Labs/cellscript-time-scripts/actions/runs/49032562392) failed both Rust reference digests despite the pinned nightly. Rebuilding with a different C compiler changed linked instructions inside the guest. The [new recipe](scripts/reference.sh) pins the C compiler and archiver and isolates the guest target directory. Rebuilding in two local paths matched both hashes, and signed and unsigned tests were repeated. Keep C and assembly tools in reproducibility manifests. The CellScript ELFs did not change.

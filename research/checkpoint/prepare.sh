@@ -14,7 +14,7 @@ git -C "$UNIQUE_REPO" show "$(cat "$study/upstream.rev"):deloyments/mainnet/delo
   node -e 'process.stdout.write(Buffer.from(JSON.parse(require("node:fs").readFileSync(0)).cell_tx.outputs_data[0].slice(2),"hex"))' > target/oracle/unique-type
 mkdir -p "$stage/research/admission"
 # Isolate both the 0.40 compiler and the original development replay.
-cp -R research/admission/{Cargo.toml,Cargo.lock,src,examples} "$stage/research/admission/"
+cp -R research/admission/{Cargo.toml,Cargo.lock,prepare.sh,sdk.rev,src,examples} "$stage/research/admission/"
 cp "$study/compiler.rev" "$stage/research/admission/"
 if [[ -z ${CELLSCRIPT_REPO:-} ]]; then
   CELLSCRIPT_REPO="$PWD/$stage/compiler.git"

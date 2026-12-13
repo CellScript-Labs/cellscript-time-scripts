@@ -37,3 +37,7 @@ Run [the checkpoint replay](research/checkpoint/) at `b52e7e278`. Change only th
 ## TS-08 · Medium · Group stack in a mixed update
 
 The [same replay](research/checkpoint/costs.json) measures each selected program four times with unchanged results. At `b52e7e278` the index matches Rust at 1,888 bytes. Info grows from 1,936 to 2,096 and Unique grows from 2,144 to 2,448. All three reduce cycles and touched guest pages. Include these exact three-output shapes in stack lifetime studies. Compare identical CellScript sources across compiler revisions before attributing the differences to a regression. The earlier TS-02 matrix covers other shapes.
+
+## TS-09 · Medium for reproducibility · Clean staging
+
+[The initial checkpoint CI job](https://github.com/CellScript-Labs/cellscript-time-scripts/actions/runs/49052514617/job/150884663551) stopped before host compilation. The staging list omitted the admission preparation script and SDK revision. A populated local directory still contained both files. A new staging directory reproduced the omission. [The corrected list](research/checkpoint/prepare.sh) carries both inputs. Keep the empty-directory check in CI. This was a harness error on the `b52e7e278` study.

@@ -1,0 +1,28 @@
+[
+  {
+    "entry": "src_index-state-type.cell-verify",
+    "sha256": "9d0e64ddf1de803e2336a8f20c62f05c4f5b627b64e8e86f944dfe8302071629",
+    "bytes": 5000,
+    "artifact": "3c285325aa56992f49563dd7a0743f26fc1d3589b75c9f6544798efcc9e8894e",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 24,
+    "plan": "8e9210d5bef754fa3a56bbc536065901a685d72b9be591f73c24b780dfabf46b",
+    "sites": [],
+    "passed": 10,
+    "skipped": 2
+  },
+  {
+    "entry": "src_info-type.cell-verify",
+    "sha256": "55bfa6f143ff705ad06aa700beb5075aae8bf129d9c9ef124e2cf9726e7bbeda",
+    "bytes": 4544,
+    "artifact": "9ed97ca5fae4eecb0e7c6bd6d1d00e39c2049a95b6c7a3bb8988dc9a0609cb51",
+    "sameAsMigration": true,
+    "bytesDelta": 0,
+    "plans": 21,
+    "plan": "2941812c2d0c275ba65e13b35670b128459496a1c03a4f49a518a419c9a1fc98",
+    "sites": [],
+    "passed": 10,
+    "skipped": 2
+  }
+]

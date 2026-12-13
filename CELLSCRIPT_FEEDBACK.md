@@ -29,3 +29,11 @@ The initial [CI run](https://github.com/CellScript-Labs/cellscript-time-scripts/
 ## 0.40 deployment identity · high migration impact
 
 Run [the signed replay](research/current/) on `b52e7e278` and compare with `c4a998a8`. The original signed archive binds a different executable. Keeping that check requires deploying the changed code and signing again. Both ELFs shrink by 72 bytes each. The replay builds and hashes both upstream reference files before checking the inventory so it can start with an empty target directory. The two Type programs participate in six native or mixed creations and updates. The two Rust-only records stay outside native admission. Both SDKs preserve the signed Lock field and all trailing raw slots. Retain the original code references for existing Cells and compare hashes during deployment review.
+
+## TS-07 · High for readers · Independent Type checks leave a cross-output condition to the application
+
+Run [the checkpoint replay](research/checkpoint/) at `b52e7e278`. Change only the archived height from 2 to 3 and sign again. A reader expects output 2 to match the info payload at output 1. All eight original and native combinations pass node and VM checks. Both assurance modes reconstruct all seven proposals with a native participant. All eight fail the additional reader check. The Types and Recipe never declare this equality. The result is an application boundary, with no evidence of a false Checker verdict. Show application checks separately from group execution and structural admission. Keep this case as a regression for any future cross-output data relation in Recipe. A mandatory on-chain condition would change the protocol.
+
+## TS-08 · Medium · Group stack in a mixed update
+
+The [same replay](research/checkpoint/costs.json) measures each selected program four times with unchanged results. At `b52e7e278` the index matches Rust at 1,888 bytes. Info grows from 1,936 to 2,096 and Unique grows from 2,144 to 2,448. All three reduce cycles and touched guest pages. Include these exact three-output shapes in stack lifetime studies. Compare identical CellScript sources across compiler revisions before attributing the differences to a regression. The earlier TS-02 matrix covers other shapes.

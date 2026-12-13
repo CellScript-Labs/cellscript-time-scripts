@@ -6,6 +6,8 @@ This independent Grand Translation project implements the two time Types by [Ner
 
 **Research status.** The [index](src/index-state-type.cell) and [info](src/info-type.cell) programs agree with Rust on 86 paired CKB-VM transactions, including every selected exit in 92 Type groups. Six cases also run both mixed deployments. A [signed local node trial](docs/SIGNED.md) committed all eight application transactions across the four pairings. The historical VM cannot directly load the new ELFs. Existing deployments retain their code identities. Production replacement and mainnet use require separate review.
 
+**[Time Scripts with Unique Cell](research/checkpoint/)** · Eight original and native combinations issue a permanent record and continue updating the pair independently. All eight also accept a separately signed record with the wrong height. The reader must check the original time outputs before relying on the payload.
+
 ## Maintainer Invitation
 
 We invite the original authors and maintainers to claim this implementation, contribute to its development, or take over long-term maintenance. We can arrange maintainer access, hand over responsibility and, by mutual agreement, transfer this repository with its Git history to your preferred GitHub organisation. We would be happy to keep supporting the work through CellScript and its development tools.

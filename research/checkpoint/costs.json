@@ -1,0 +1,373 @@
+{
+  "programs": [
+    {
+      "elf_bytes": 21120,
+      "funded_shannons": 2122000000000,
+      "occupied_shannons": 2116100000000
+    },
+    {
+      "elf_bytes": 21120,
+      "funded_shannons": 2122000000000,
+      "occupied_shannons": 2116100000000
+    },
+    {
+      "elf_bytes": 5000,
+      "funded_shannons": 510000000000,
+      "occupied_shannons": 504100000000
+    },
+    {
+      "elf_bytes": 4544,
+      "funded_shannons": 464400000000,
+      "occupied_shannons": 458500000000
+    },
+    {
+      "elf_bytes": 29528,
+      "funded_shannons": 2962800000000,
+      "occupied_shannons": 2956900000000
+    },
+    {
+      "elf_bytes": 12968,
+      "funded_shannons": 1306800000000,
+      "occupied_shannons": 1300900000000
+    }
+  ],
+  "signed_sha256": "0x38d99dda38dc750fb796c54a5e8ca04e6906ccb6f9cd1b7b38ea4e91aa07eb7d",
+  "trials": {
+    "cellscript_native_record": {
+      "advanced": [
+        1731513,
+        12279,
+        17579
+      ],
+      "created": [
+        1718829,
+        15442,
+        16533
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 12279,
+            "program": 2,
+            "stack_bytes": 1888,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 17579,
+            "program": 3,
+            "stack_bytes": 2096,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 23243,
+            "program": 5,
+            "stack_bytes": 2448,
+            "touched_bytes": 24576
+          }
+        ],
+        "type_cycles": 53101,
+        "wallet_cycles": 1700821
+      },
+      "updated": [
+        1700821,
+        12279,
+        17579,
+        23243
+      ]
+    },
+    "cellscript_rust_record": {
+      "advanced": [
+        1716871,
+        12279,
+        17579
+      ],
+      "created": [
+        1729264,
+        15442,
+        16533
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 12279,
+            "program": 2,
+            "stack_bytes": 1888,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 17579,
+            "program": 3,
+            "stack_bytes": 2096,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 54923,
+            "program": 4,
+            "stack_bytes": 2144,
+            "touched_bytes": 573440
+          }
+        ],
+        "type_cycles": 84781,
+        "wallet_cycles": 1710565
+      },
+      "updated": [
+        1710565,
+        12279,
+        17579,
+        54923
+      ]
+    },
+    "original_index_native_record": {
+      "advanced": [
+        1697434,
+        38225,
+        17579
+      ],
+      "created": [
+        1702133,
+        33607,
+        16533
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 38223,
+            "program": 0,
+            "stack_bytes": 1888,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 17579,
+            "program": 3,
+            "stack_bytes": 2096,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 23243,
+            "program": 5,
+            "stack_bytes": 2448,
+            "touched_bytes": 24576
+          }
+        ],
+        "type_cycles": 79045,
+        "wallet_cycles": 1701236
+      },
+      "updated": [
+        1701236,
+        38223,
+        17579,
+        23243
+      ]
+    },
+    "original_index_rust_record": {
+      "advanced": [
+        1730655,
+        38225,
+        17579
+      ],
+      "created": [
+        1687196,
+        33607,
+        16533
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 38223,
+            "program": 0,
+            "stack_bytes": 1888,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 17579,
+            "program": 3,
+            "stack_bytes": 2096,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 54923,
+            "program": 4,
+            "stack_bytes": 2144,
+            "touched_bytes": 573440
+          }
+        ],
+        "type_cycles": 110725,
+        "wallet_cycles": 1679474
+      },
+      "updated": [
+        1679474,
+        38223,
+        17579,
+        54923
+      ]
+    },
+    "original_info_native_record": {
+      "advanced": [
+        1703760,
+        12279,
+        45518
+      ],
+      "created": [
+        1706139,
+        15442,
+        37011
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 12279,
+            "program": 2,
+            "stack_bytes": 1888,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 45518,
+            "program": 1,
+            "stack_bytes": 1936,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 23243,
+            "program": 5,
+            "stack_bytes": 2448,
+            "touched_bytes": 24576
+          }
+        ],
+        "type_cycles": 81040,
+        "wallet_cycles": 1730500
+      },
+      "updated": [
+        1730500,
+        12279,
+        45518,
+        23243
+      ]
+    },
+    "original_info_rust_record": {
+      "advanced": [
+        1719473,
+        12279,
+        45518
+      ],
+      "created": [
+        1699051,
+        15442,
+        37011
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 12279,
+            "program": 2,
+            "stack_bytes": 1888,
+            "touched_bytes": 16384
+          },
+          {
+            "cycles": 45518,
+            "program": 1,
+            "stack_bytes": 1936,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 54923,
+            "program": 4,
+            "stack_bytes": 2144,
+            "touched_bytes": 573440
+          }
+        ],
+        "type_cycles": 112720,
+        "wallet_cycles": 1710977
+      },
+      "updated": [
+        1710977,
+        12279,
+        45518,
+        54923
+      ]
+    },
+    "rust_native_record": {
+      "advanced": [
+        1675662,
+        38225,
+        45518
+      ],
+      "created": [
+        1730998,
+        33607,
+        37011
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 38223,
+            "program": 0,
+            "stack_bytes": 1888,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 45518,
+            "program": 1,
+            "stack_bytes": 1936,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 23243,
+            "program": 5,
+            "stack_bytes": 2448,
+            "touched_bytes": 24576
+          }
+        ],
+        "type_cycles": 106984,
+        "wallet_cycles": 1697960
+      },
+      "updated": [
+        1697960,
+        38223,
+        45518,
+        23243
+      ]
+    },
+    "rust_rust_record": {
+      "advanced": [
+        1710384,
+        38225,
+        45518
+      ],
+      "created": [
+        1707595,
+        33607,
+        37011
+      ],
+      "issue": {
+        "groups": [
+          {
+            "cycles": 38223,
+            "program": 0,
+            "stack_bytes": 1888,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 45518,
+            "program": 1,
+            "stack_bytes": 1936,
+            "touched_bytes": 561152
+          },
+          {
+            "cycles": 54923,
+            "program": 4,
+            "stack_bytes": 2144,
+            "touched_bytes": 573440
+          }
+        ],
+        "type_cycles": 138664,
+        "wallet_cycles": 1694696
+      },
+      "updated": [
+        1694696,
+        38223,
+        45518,
+        54923
+      ]
+    }
+  }
+}

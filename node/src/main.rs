@@ -73,19 +73,19 @@ fn commit(net: &CkbDevnet, tx: &Value, label: &str) -> Result<Value> {
 }
 
 const SECP: &str = "0x709f3fda12f561cfacf92273c57a98fede188a3f1a59b1f888d113f9cce08649";
-fn deploy(net: &mut CkbDevnet, base: &str, code: &[Vec<u8>; 4], wallet: &Value) -> Result<Value> {
+fn deploy(net: &mut CkbDevnet, base: &str, code: &[Vec<u8>], wallet: &Value, funded: usize) -> Result<Value> {
     let always = always_success_lock("0x");
-    let caps = code.each_ref().map(|v| (v.len() as u64 + 100) * SHANNONS);
-    let need = caps.iter().sum::<u64>() + 4 * FUND;
+    let caps: Vec<_> = code.iter().map(|v| (v.len() as u64 + 100) * SHANNONS).collect();
+    let need = caps.iter().sum::<u64>() + funded as u64 * FUND;
     let funding = net.collect_spendable(need + 1000 * SHANNONS)?;
-    let mut outputs = caps.map(|cap| output(cap, &always)).to_vec();
-    outputs.extend(vec![output(FUND, wallet); 4]);
+    let mut outputs: Vec<_> = caps.into_iter().map(|cap| output(cap, &always)).collect();
+    outputs.extend(vec![output(FUND, wallet); funded]);
     outputs.push(output(funding["total_capacity"].as_u64().context("funding")? - need, &always));
     let mut tx = build(funding_cells(&funding), outputs, vec![always_success_dep(base)])?;
     for (i, bytes) in code.iter().enumerate() {
         tx["outputs_data"][i] = json!(hex0x(bytes));
     }
-    commit(net, &tx, "deploy four programs and fund four wallet inputs")
+    commit(net, &tx, "deploy programs and fund wallet inputs")
 }
 fn dependencies(deploy: &Value, groups: &str, programs: &[usize]) -> Result<Vec<Value>> {
     let mut deps = vec![json!({"dep_type":"dep_group","out_point":out_point(groups,0)})];
@@ -140,7 +140,7 @@ fn sign(tx: &mut Value, key: &SecretKey) -> Result<()> {
     Ok(())
 }
 
-fn creation(hashes: &[String; 4], deployment: &Value, groups: &str, slot: usize, programs: [usize; 2]) -> Result<Value> {
+fn creation(hashes: &[String], deployment: &Value, groups: &str, slot: usize, programs: [usize; 2]) -> Result<Value> {
     let point: packed::OutPoint = serde_json::from_value::<ckb_jsonrpc_types::OutPoint>(out_point(
         committed_transaction_hash(deployment)?,
         slot as u64,
@@ -179,7 +179,7 @@ fn run(net: &mut CkbDevnet, genesis: &Value, code: &[Vec<u8>; 4]) -> Result<Valu
     let groups = genesis["transactions"][1]["hash"].as_str().context("dep group")?;
     ensure!(ckb_hash_hex(&decode_hex(base["outputs_data"][1].as_str().context("secp")?)?) == SECP);
     let (key, wallet) = user()?;
-    let mut deployment = deploy(net, cellbase, code, &wallet)?;
+    let mut deployment = deploy(net, cellbase, code, &wallet, 4)?;
     let hashes = code.each_ref().map(|v| ckb_hash_hex(v));
     let mut rows = json!({});
     for (offset, (name, programs)) in MODES.into_iter().enumerate() {
@@ -215,6 +215,7 @@ fn run(net: &mut CkbDevnet, genesis: &Value, code: &[Vec<u8>; 4]) -> Result<Valu
     }
     Ok(json!({"deployment":deployment,"genesis_cellbase":cellbase,"genesis_dep_groups":groups,"trials":rows}))
 }
+mod checkpoint;
 fn main() -> Result<()> {
     let repo = Path::new(".deps/ckb").canonicalize()?;
     let binary = Path::new(&std::env::var("CKB_BIN")?).canonicalize()?;
@@ -222,14 +223,15 @@ fn main() -> Result<()> {
     let pin = include_str!("../ckb.rev").trim();
     ensure!(version.starts_with(&format!("ckb 0.207.0 ({} ", &pin[..7])), "wrong version");
     let dir = fs::canonicalize(std::env::var("RUN_DIR")?)?;
-    let code = binaries(Path::new("."))?;
+    let checkpoint = std::env::args().nth(1).as_deref() == Some("--checkpoint");
     let mut net = CkbDevnet::new(repo, binary.clone(), dir.clone())?;
     net.start()?;
     let genesis = net.get_block_by_number(0)?;
     let info = net.rpc("get_blockchain_info", vec![])?;
     ensure!(info["chain"] == "ckb_integration_test");
     let network = json!({"chain_id":info["chain"],"genesis_hash":genesis["header"]["hash"]});
-    let run = run(&mut net, &genesis, &code)?;
+    let run =
+        if checkpoint { checkpoint::run(&mut net, &genesis)? } else { run(&mut net, &genesis, &binaries(Path::new("."))?)? };
     let report = json!({"ckb":version.trim(),"revision":pin,"binary_sha256":sha256_hex(&fs::read(binary)?),"network":network,"run":run});
     fs::write(dir.join("signed.json"), serde_json::to_string_pretty(&report)? + "\n")?;
     Ok(())

@@ -1,0 +1,52 @@
+// SPDX-License-Identifier: MIT
+// Independent implementation of utxostack/unique-cell, copyright 2024 CELL Studio.
+module unique_cell::unique_type;
+
+// The canonical Molecule Script prefix includes the length of its args.
+const ARGS_OFFSET: u64 = 53;
+const ID_BYTES: u64 = 20;
+
+const ENCODING: u64 = 4;
+const INVALID_ID: u64 = 6;
+const FORBIDDEN_INPUT: u64 = 7;
+const DUPLICATE_OUTPUT: u64 = 8;
+
+// The 44-byte packed CellInput followed by the absolute output index.
+private struct IdPreimage has copy, drop, store, fixed, serializable, non_linear {
+    since_value: u64,
+    previous_tx: Hash,
+    previous_index: u32,
+    output_index: u64,
+}
+
+private fn valid_id(index: u64) -> bool {
+    let first = source::input(0);
+    let preimage = new IdPreimage {
+        since_value: ckb::input_since_at(first),
+        previous_tx: ckb::input_out_point_tx_hash(first),
+        previous_index: ckb::input_out_point_index(first),
+        output_index: index,
+    };
+    let id = ckb::hash_data_packed(preimage).0;
+    let cell = source::output(index);
+    if ckb::cell_type_size(cell) != ARGS_OFFSET + ID_BYTES { return false; }
+    for i in 0..ID_BYTES {
+        if ckb::cell_type_u8(cell, ARGS_OFFSET + i) != id[i] as u64 { return false; }
+    }
+    return true;
+}
+
+public action verify() -> u64 {
+    let copies = ckb::cell_count(source::group_output(0));
+    if copies > 1 { return DUPLICATE_OUTPUT; }
+    if copies == 0 { return ENCODING; }
+    let identity = ckb::current_script_hash();
+    // The group has exactly one output. Stop as soon as we find it.
+    let mut i: u64 = 0;
+    while !ckb::cell_has_type(source::output(i)) || ckb::cell_type_hash(source::output(i)) != identity {
+        i += 1;
+    }
+    if !valid_id(i) { return INVALID_ID; }
+    if ckb::cell_count(source::group_input(0)) != 0 { return FORBIDDEN_INPUT; }
+    return 0;
+}

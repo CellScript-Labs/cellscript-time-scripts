@@ -57,11 +57,16 @@ const MODES: [(&str, [usize; 2]); 4] =
 
 fn prepare(work: &Path, name: &str, index: usize, network: &Value) -> Value {
     let package = work.join(name);
-    let lab = Path::new("research/admission");
+    let (manifest, source) = if name == "unique" {
+        let dir = Path::new("research/checkpoint/unique");
+        (dir.to_owned(), dir.join("main.cell"))
+    } else {
+        (Path::new("research/admission").join(name), format!("src/{name}.cell").into())
+    };
     fs::create_dir_all(package.join("src")).unwrap();
-    fs::copy(format!("src/{name}.cell"), package.join("src/main.cell")).unwrap();
+    fs::copy(&source, package.join("src/main.cell")).unwrap();
     for f in ["Cell.toml", "Cell.lock"] {
-        fs::copy(lab.join(name).join(f), package.join(f)).unwrap();
+        fs::copy(manifest.join(f), package.join(f)).unwrap();
     }
     let canonical = package.canonicalize().unwrap();
     let root = camino::Utf8Path::from_path(&canonical).unwrap();
@@ -109,11 +114,15 @@ fn prepare(work: &Path, name: &str, index: usize, network: &Value) -> Value {
         per_mode[mode] = descriptor;
     }
     println!("{name} {} bytes {}", elf.len(), sha(elf));
-    json!({"program":name,"elf_bytes":elf.len(),"elf_sha256":sha(elf),"source_sha256":sha(&fs::read(format!("src/{name}.cell")).unwrap()),
+    json!({"program":name,"elf_bytes":elf.len(),"elf_sha256":sha(elf),"source_sha256":sha(&fs::read(source).unwrap()),
         "proof_records":meta.runtime.proof_plan.len(),"effects":action.effects,"descriptors":per_mode})
 }
 
+mod checkpoint;
 fn main() {
+    if std::env::args().nth(1).as_deref() == Some("--checkpoint") {
+        return checkpoint::run();
+    }
     let source = "docs/signed.json";
     let record: Value = serde_json::from_slice(&fs::read(source).unwrap()).unwrap();
     let network = &record["network"];
@@ -153,11 +162,13 @@ fn main() {
             artifacts: &artifacts,
             name,
             slot: 4 + offset,
-            programs,
+            programs: &programs,
+            types: &TYPES,
             code: &restored["outputs_data"],
         };
         for action in ["created", "updated"] {
-            steps.push(input.step(action));
+            let stale = &saved["trials"][name]["rejections"][if action == "created" { 1 } else { 5 }];
+            steps.push(input.step(action, Some(stale)));
         }
     }
     let evidence = json!({"compiler":include_str!("../compiler.rev").trim(),"sdk":include_str!("../sdk.rev").trim(),
@@ -169,15 +180,16 @@ struct Review<'a> {
     work: &'a Path,
     network: &'a Value,
     saved: &'a Value,
-    artifacts: &'a [Value; 2],
+    artifacts: &'a [Value],
     name: &'a str,
     slot: usize,
-    programs: [usize; 2],
+    programs: &'a [usize],
+    types: &'a [&'a str],
     code: &'a Value,
 }
 impl Review<'_> {
-    fn step(&self, action: &str) -> Value {
-        let Self { work, network, saved, artifacts, name, slot, programs, code } = *self;
+    fn step(&self, action: &str, stale_slot: Option<&Value>) -> Value {
+        let Self { work, network, saved, artifacts, name, slot, programs, types, code } = *self;
         let trial = &saved["trials"][name];
         let create = action == "created";
         let receipt = &trial[action];
@@ -186,7 +198,7 @@ impl Review<'_> {
         let packed = unpack(tx);
         let count = if create { 1 } else { 2 };
         assert_eq!(packed.raw().inputs().len(), count);
-        assert_eq!(packed.raw().outputs().len(), 2);
+        assert_eq!(packed.raw().outputs().len(), programs.len());
         assert_eq!(receipt["tx_hash"], bytes(packed.calc_tx_hash().as_slice()));
         let inputs: Vec<_> = (0..count)
             .map(|i| {
@@ -200,25 +212,26 @@ impl Review<'_> {
                 value
             })
             .collect();
-        let outputs = [cell(tx, 0), cell(tx, 1)];
+        assert_eq!(types.len(), programs.len());
+        let outputs: Vec<_> = (0..programs.len()).map(|i| cell(tx, i)).collect();
         let deps: Vec<_> = tx["cell_deps"]
             .as_array()
             .unwrap()
             .iter()
             .map(|d| json!({"out_point":point(&d["out_point"]),"dep_type":d["dep_type"]}))
             .collect();
-        let mut recipe = json!({"roots":TYPES,"actions":{}});
+        let mut recipe = json!({"roots":types,"actions":{}});
         let mut roles = vec![];
         let mut claims = vec![];
         let mut active = vec![];
         let mut ins = std::collections::BTreeMap::new();
         let mut outs = std::collections::BTreeMap::new();
-        for (i, program) in programs.into_iter().enumerate() {
-            let id = TYPES[i];
+        for (i, program) in programs.iter().copied().enumerate() {
+            let id = types[i];
             let selected = &outputs[i]["type"];
             assert_eq!(selected["code_hash"], hash(&decode(&code[program])));
             assert_eq!(selected["hash_type"], "data2");
-            if !create {
+            if !create && i < count {
                 assert_eq!(inputs[i]["type"], *selected);
             }
             assert_eq!(
@@ -232,9 +245,9 @@ impl Review<'_> {
                 action["inputs"] = json!(["before"]);
                 ins.insert(RecipeRole::new(id, "before"), inputs[i].clone());
             }
-            if program >= 2 {
+            if artifacts[i]["elf_sha256"] == sha(&decode(&code[program])) {
                 active.push(i);
-                let (port, location) = if create { ("after", "output") } else { ("before", "input") };
+                let (port, location) = if create || !has_input { ("after", "output") } else { ("before", "input") };
                 action["entry"] = json!({"entry":{"kind":"action","name":"verify"},"location":location,"port":port,"script_role":"type","script":selected});
                 for (loc, cells) in [("input", inputs.as_slice()), ("output", outputs.as_slice())] {
                     for (n, c) in cells.iter().enumerate() {
@@ -267,7 +280,7 @@ impl Review<'_> {
             slots.push(json!({"raw":{"bytes":bytes(&content),"schema_hash":abi,"commitment":digest}}));
             if let Some(&packer) = active.first() {
                 owners.push(
-                    json!({"name":label,"artifact":TYPES[packer],"field":"raw","index":j,"ownership":"exclusive-write",
+                    json!({"name":label,"artifact":types[packer],"field":"raw","index":j,"ownership":"exclusive-write",
                 "abi":abi,"value_commitment":digest,"signing_domain":"secp256k1-blake160-sighash-all"}),
                 );
             }
@@ -305,7 +318,7 @@ impl Review<'_> {
             let report = result.unwrap();
             assert_eq!(report.status, "ok", "{:?}", report.conflicts);
             for &i in &active {
-                assert_eq!(report.evidence.metadata_transaction_validation[TYPES[i]].status, "ok");
+                assert_eq!(report.evidence.metadata_transaction_validation[types[i]].status, "ok");
             }
             let probe = work.join("changed.json");
             for j in 1..=count {
@@ -318,7 +331,7 @@ impl Review<'_> {
             changed["witnesses"] = json!([]);
             write(&probe, &changed);
             assert!(check(&probe).unwrap_err().message.contains("exactly one whole-slot writer"));
-            if active.len() == 2 {
+            if active.len() >= 2 {
                 let mut collision = input.clone();
                 for d in collision["cell_deps"].as_array_mut().unwrap() {
                     d["name"] = json!("program");
@@ -329,27 +342,28 @@ impl Review<'_> {
             // Rebinding both the payload and its commitment is a new proposal.
             // The VM checks the old signature against exactly these altered bytes.
             let mut changed = input.clone();
-            let row = &trial["rejections"][if create { 1 } else { 5 }];
-            let altered = &row["tx"]["witnesses"][1];
-            let commitment = hash(&decode(altered));
-            changed["transaction"]["witnesses"][1]["raw"]["bytes"] = altered.clone();
-            changed["transaction"]["witnesses"][1]["raw"]["commitment"] = json!(commitment);
-            changed["witnesses"][0]["value_commitment"] = json!(commitment);
-            write(&probe, &changed);
-            let rebound = check(&probe).unwrap();
-            assert_eq!(rebound.status, "ok");
-            assert_ne!(rebound.bundle_hash, report.bundle_hash);
-            let msg = serde_json::to_vec(&rebound).unwrap();
-            let (repacked, _) = if mode == "developer" {
-                materialize_compiled_protocol_bundle_report(&msg, &rebound.bundle_hash).unwrap()
-            } else {
-                materialize_protocol_bundle_report(&msg).unwrap()
-            };
-            assert_eq!(repacked.data().as_slice(), unpack(&row["tx"]).as_slice());
-            assert_eq!(repacked.hash(), packed.calc_tx_hash());
-            assert_eq!(row["expected_exit"], -31);
-            out["changed_signed_slot"] = json!({"bytes_sha256":sha(repacked.data().as_slice()),"same_raw_hash":true,
+            if let Some(row) = stale_slot {
+                let altered = &row["tx"]["witnesses"][1];
+                let commitment = hash(&decode(altered));
+                changed["transaction"]["witnesses"][1]["raw"]["bytes"] = altered.clone();
+                changed["transaction"]["witnesses"][1]["raw"]["commitment"] = json!(commitment);
+                changed["witnesses"][0]["value_commitment"] = json!(commitment);
+                write(&probe, &changed);
+                let rebound = check(&probe).unwrap();
+                assert_eq!(rebound.status, "ok");
+                assert_ne!(rebound.bundle_hash, report.bundle_hash);
+                let msg = serde_json::to_vec(&rebound).unwrap();
+                let (repacked, _) = if mode == "developer" {
+                    materialize_compiled_protocol_bundle_report(&msg, &rebound.bundle_hash).unwrap()
+                } else {
+                    materialize_protocol_bundle_report(&msg).unwrap()
+                };
+                assert_eq!(repacked.data().as_slice(), unpack(&row["tx"]).as_slice());
+                assert_eq!(repacked.hash(), packed.calc_tx_hash());
+                assert_eq!(row["expected_exit"], -31);
+                out["changed_signed_slot"] = json!({"bytes_sha256":sha(repacked.data().as_slice()),"same_raw_hash":true,
                 "new_bundle":true,"lock_exit":-31,"admission":"structural"});
+            }
             reports.push(report);
         }
         if active.is_empty() {
@@ -381,7 +395,7 @@ impl Review<'_> {
                 assert_eq!(group.script_role, "type");
                 assert_eq!(group.output_indexes.iter().map(|x| x.global_index as usize).collect::<Vec<_>>(), [i]);
                 let before: Vec<_> = group.input_indexes.iter().map(|x| x.global_index as usize).collect();
-                assert_eq!(before, if create { vec![] } else { vec![i] });
+                assert_eq!(before, if create || i >= count { vec![] } else { vec![i] });
             }
             out[mode] =
                 json!({"admitted":true,"assurance":ev.artifact_assurance,"groups":ev.script_groups,"fee":ev.fee_shannons});

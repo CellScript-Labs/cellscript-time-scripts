@@ -7,6 +7,10 @@ use cost_measurement::{CycleObservation, measure_group};
 #[rustfmt::skip]
 #[path = "../../.deps/cellscript/tests/support/cost_measurement.rs"]
 mod cost_measurement;
+#[rustfmt::skip]
+#[path = "../../.deps/cellscript/tests/support/cost_trace.rs"]
+mod cost_trace;
+mod checkpoint;
 use secp256k1::ecdsa::{RecoverableSignature, RecoveryId};
 
 pub(super) fn verify_signature(receipt: &Value, index: usize, source: &Value, output: usize) -> Result<()> {
@@ -95,7 +99,7 @@ fn block(receipt: &Value, tx: &TransactionView) -> Result<HeaderView> {
     Ok(header)
 }
 
-fn replay_groups(vm: &Vm, name: &str, receipt: &Value, tx: &TransactionView) -> Result<()> {
+fn replay_groups(vm: &Vm, name: &str, receipt: &Value, tx: &TransactionView) -> Result<Vec<u64>> {
     let total = vm.verify_tx(tx, LIMIT)?;
     ensure!(receipt["cycles"] == format!("0x{total:x}"));
     let mut costs = Vec::new();
@@ -126,7 +130,7 @@ fn replay_groups(vm: &Vm, name: &str, receipt: &Value, tx: &TransactionView) -> 
     }
     ensure!(costs.iter().sum::<u64>() == total);
     eprintln!("{name} {} {costs:?} = {total}", receipt["tx_hash"]);
-    Ok(())
+    Ok(costs)
 }
 
 fn replay(report: &Value) -> Result<()> {

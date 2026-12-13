@@ -25,3 +25,7 @@ The two Rust-only transactions execute successfully but both development modes r
 ## TS-06 · Medium for reproducibility · Reference toolchain
 
 The initial [CI run](https://github.com/CellScript-Labs/cellscript-time-scripts/actions/runs/49032562392) failed both Rust reference digests despite the pinned nightly. Rebuilding with a different C compiler changed linked instructions inside the guest. The [new recipe](scripts/reference.sh) pins the C compiler and archiver and isolates the guest target directory. Rebuilding in two local paths matched both hashes, and signed and unsigned tests were repeated. Keep C and assembly tools in reproducibility manifests. The CellScript ELFs did not change.
+
+## 0.40 deployment identity · high migration impact
+
+Run [the signed replay](research/current/) on `b52e7e278` and compare with `c4a998a8`. The original signed archive binds a different executable. Keeping that check requires deploying the changed code and signing again. Both ELFs shrink by 72 bytes each. The replay builds and hashes both upstream reference files before checking the inventory so it can start with an empty target directory. The two Type programs participate in six native or mixed creations and updates. The two Rust-only records stay outside native admission. Both SDKs preserve the signed Lock field and all trailing raw slots. Retain the original code references for existing Cells and compare hashes during deployment review.

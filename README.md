@@ -1,5 +1,7 @@
 # Nervina Time Scripts in CellScript
 
+**[0.40 signed deployment](research/current/)** — The two Type programs participate in six native or mixed creations and updates. The two Rust-only records stay outside native admission. Both SDKs preserve the signed Lock field and all trailing raw slots.
+
 This independent Grand Translation project implements the two time Types by [Nervina Labs](https://github.com/nervina-labs/ckb-time-scripts/tree/b76c7913a92e98bec880edacb20cec932a50c870), with upstream contributions by duanyytop and Dylan. The Rust reference is `b76c7913`. The [upstream license](licenses/Time-Scripts-MIT) and [new code license](LICENSE) are MIT.
 
 **Research status.** The [index](src/index-state-type.cell) and [info](src/info-type.cell) programs agree with Rust on 86 paired CKB-VM transactions, including every selected exit in 92 Type groups. Six cases also run both mixed deployments. A [signed local node trial](docs/SIGNED.md) committed all eight application transactions across the four pairings. The historical VM cannot directly load the new ELFs. Existing deployments retain their code identities. Production replacement and mainnet use require separate review.

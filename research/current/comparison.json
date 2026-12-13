@@ -1,0 +1,23 @@
+{
+  "programs": [
+    {
+      "name": "index-state-type",
+      "previous_bytes": 5072,
+      "current_bytes": 5000,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 24
+    },
+    {
+      "name": "info-type",
+      "previous_bytes": 4616,
+      "current_bytes": 4544,
+      "delta": -72,
+      "same_elf": false,
+      "proof_records": 21
+    }
+  ],
+  "transactions": 8,
+  "admitted_per_mode": 6,
+  "outside_admission": 2
+}

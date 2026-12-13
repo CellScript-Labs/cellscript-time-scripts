@@ -29,3 +29,25 @@ jobs:
           cargo test --locked --manifest-path node/Cargo.toml -- --test-threads=1 | tee target/receipts.log
           grep -Fq 'test result: ok. 2 passed;' target/receipts.log
       - run: node research/admission/check.mjs --records-only
+
+  current-admission:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_TEST_DEBUG: "0"
+      CARGO_INCREMENTAL: "0"
+      CARGO_BUILD_JOBS: "4"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22.18.0"
+      - run: sudo apt-get update && sudo apt-get install -y clang llvm libclang-dev
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt,clippy,llvm-tools-preview
+      - run: rustup toolchain install 1.74.0 --profile minimal
+      - run: rustup toolchain install nightly-2020-09-28 --profile minimal --target riscv64imac-unknown-none-elf
+      - run: ./research/current/replay.sh

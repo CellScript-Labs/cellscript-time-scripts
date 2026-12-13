@@ -1,0 +1,64 @@
+// SPDX-License-Identifier: MIT
+// Independent implementation of Nervina Labs' time index, b76c7913.
+module time_scripts::index;
+
+const SLOTS: u64 = 12;
+const INVALID_ARGS: u64 = 5;
+const MISSING_INDEX: u64 = 6;
+const BAD_LENGTH: u64 = 7;
+const BAD_COUNT: u64 = 8;
+const BAD_INDEX: u64 = 9;
+const BAD_SUCCESSOR: u64 = 10;
+
+// Upstream selects update on an equal input code hash, even across
+// Script arguments. Actual group membership is checked separately.
+fn is_update(code: Hash) -> bool {
+    let count = ckb::cell_count(source::input(0));
+    for i in 0..count {
+        let cell = source::input(i);
+        if ckb::cell_has_type(cell) && ckb::cell_type_code_hash(cell) == code {
+            return true;
+        }
+    }
+    return false;
+}
+
+// Molecule Script header plus the 36-byte OutPoint of absolute input 0.
+fn valid_origin() -> bool {
+    let out = source::group_output(0);
+    if ckb::cell_type_size(out) != 89 { return false; }
+    let first = source::input(0);
+    let raw = ckb::script_hash(ckb::input_out_point_tx_hash(first)).0;
+    for i in 0..32 {
+        if ckb::cell_type_u8(out, 53 + i) as u64 != raw[i] as u64 { return false; }
+    }
+    let mut index: u64 = 0;
+    for i in 0..4 {
+        index = index * 256 + ckb::cell_type_u8(out, 88 - i) as u64;
+    }
+    return index == ckb::input_out_point_index(first) as u64;
+}
+
+pub action verify() -> u64 {
+    let out = source::group_output(0);
+    let before = source::group_input(0);
+    if ckb::cell_count(out) == 0 { return MISSING_INDEX; }
+    let update = is_update(ckb::cell_type_code_hash(out));
+    if update {
+        if ckb::cell_count(before) == 0 { return MISSING_INDEX; }
+        if ckb::cell_data_size(before) != 2 { return BAD_LENGTH; }
+        if ckb::cell_data_u8(before, 0) as u64 >= SLOTS { return BAD_INDEX; }
+        if ckb::cell_data_u8(before, 1) as u64 != SLOTS { return BAD_COUNT; }
+    } else {
+        if !valid_origin() { return INVALID_ARGS; }
+    }
+    if ckb::cell_data_size(out) != 2 { return BAD_LENGTH; }
+    let value = ckb::cell_data_u8(out, 0) as u64;
+    if value >= SLOTS { return BAD_INDEX; }
+    if ckb::cell_data_u8(out, 1) as u64 != SLOTS { return BAD_COUNT; }
+    if update {
+        let prior = ckb::cell_data_u8(before, 0) as u64;
+        if (prior + 1) % SLOTS != value { return BAD_SUCCESSOR; }
+    }
+    return 0;
+}

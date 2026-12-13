@@ -1,0 +1,71 @@
+// SPDX-License-Identifier: MIT
+// Independent implementation of Nervina Labs' time info, b76c7913.
+module time_scripts::info;
+
+const INVALID_ARGS: u64 = 5;
+const BAD_INFO_LENGTH: u64 = 6;
+const BAD_INDEX_LENGTH: u64 = 7;
+const MISSING_INFO: u64 = 8;
+const WRONG_INDEX: u64 = 9;
+const STALE_TIMESTAMP: u64 = 10;
+const STALE_HEIGHT: u64 = 11;
+const BAD_SINCE: u64 = 12;
+const MISSING_INDEX: u64 = 13;
+const TIMESTAMP_FLAG: u64 = 4611686018427387904;
+
+// Upstream selects update on an equal input code hash, even across
+// Script arguments. Actual group membership is checked separately.
+fn is_update(code: Hash) -> bool {
+    let count = ckb::cell_count(source::input(0));
+    for i in 0..count {
+        let cell = source::input(i);
+        if ckb::cell_has_type(cell) && ckb::cell_type_code_hash(cell) == code {
+            return true;
+        }
+    }
+    return false;
+}
+
+pub action verify() -> u64 {
+    let info = source::group_output(0);
+    let head = source::output(0);
+    if ckb::cell_count(info) == 0 { return MISSING_INFO; }
+    let length = ckb::cell_data_size(info);
+    if !is_update(ckb::cell_type_code_hash(info)) {
+        if !ckb::cell_has_type(head) { return MISSING_INDEX; }
+        let size = ckb::cell_type_size(info);
+        if ckb::cell_type_size(head) != size { return INVALID_ARGS; }
+        // The first output supplies the arguments, with no code identity check.
+        for i in 53..size {
+            if ckb::cell_type_u8(head, i) != ckb::cell_type_u8(info, i) {
+                return INVALID_ARGS;
+            }
+        }
+        if length != 5 && length != 9 { return BAD_INFO_LENGTH; }
+        return 0;
+    }
+
+    let prior = source::group_input(0);
+    if ckb::cell_count(prior) == 0 { return MISSING_INFO; }
+    if ckb::cell_data_size(head) != 2 { return BAD_INDEX_LENGTH; }
+    if length != 5 && length != 9 { return BAD_INFO_LENGTH; }
+    if ckb::cell_data_size(prior) != length { return BAD_INFO_LENGTH; }
+    if ckb::cell_data_u8(info, 0) != ckb::cell_data_u8(head, 0) { return WRONG_INDEX; }
+
+    // A leading slot byte precedes a big-endian timestamp or block number.
+    let mut old: u64 = 0;
+    let mut next: u64 = 0;
+    for i in 1..length {
+        old = old * 256 + ckb::cell_data_u8(prior, i) as u64;
+        next = next * 256 + ckb::cell_data_u8(info, i) as u64;
+    }
+    let since = ckb::input_since_at(prior);
+    if length == 5 {
+        if old >= next { return STALE_TIMESTAMP; }
+        if since != TIMESTAMP_FLAG + next { return BAD_SINCE; }
+    } else {
+        if old >= next { return STALE_HEIGHT; }
+        if since != next { return BAD_SINCE; }
+    }
+    return 0;
+}

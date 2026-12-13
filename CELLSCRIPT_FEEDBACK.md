@@ -1,5 +1,9 @@
 # CellScript feedback
 
+## Authoring v16 · Migration evidence
+
+All 2 selected entries retained their ELF and EffectFacts digests. Rebuild the package interface, typed evidence and scheduling sidecars together. See the [pinned comparison and reproduction](research/authoring-v16/README.md). The scheduler now requires instance binding. Preserve the historical compiler pin when replaying earlier evidence.
+
 [Public revision](compiler.rev) `1f465296` and [development revision](research/admission/compiler.rev) `c4a998a8` have separate evidence. The issues below concern portability, interoperability and cost. The sampled verdicts agree.
 
 ## TS-01 · High for a historical deployment · VM generation

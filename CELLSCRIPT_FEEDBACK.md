@@ -45,3 +45,11 @@ The [same replay](research/checkpoint/costs.json) measures each selected program
 ## TS-09 · Medium for reproducibility · Clean staging
 
 [The initial checkpoint CI job](https://github.com/CellScript-Labs/cellscript-time-scripts/actions/runs/49052514617/job/150884663551) stopped before host compilation. The staging list omitted the admission preparation script and SDK revision. A populated local directory still contained both files. A new staging directory reproduced the omission. [The corrected list](research/checkpoint/prepare.sh) carries both inputs. Keep the empty-directory check in CI. This was a harness error on the `b52e7e278` study.
+
+## Frozen source and SDK replay at 48f9aa41b
+
+The [dual-mode replay](research/dual-sdk/) fixes each package to
+the same source closure as the signed artifact. A lock for the earlier
+source failed with E2610. Regenerating the dependency-free locks once
+and verifying the resulting ELF and metadata in both modes allows
+reproduction without changing the earlier evidence.

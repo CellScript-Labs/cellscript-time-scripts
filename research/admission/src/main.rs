@@ -65,6 +65,7 @@ fn prepare(work: &Path, name: &str, index: usize, network: &Value) -> Value {
     };
     fs::create_dir_all(package.join("src")).unwrap();
     fs::copy(&source, package.join("src/main.cell")).unwrap();
+    fs::copy("src/checked.cell", package.join("src/checked.cell")).unwrap();
     for f in ["Cell.toml", "Cell.lock"] {
         fs::copy(manifest.join(f), package.join(f)).unwrap();
     }
@@ -172,7 +173,7 @@ fn main() {
         }
     }
     let evidence = json!({"compiler":include_str!("../compiler.rev").trim(),"sdk":include_str!("../sdk.rev").trim(),
-        "signed_sha256":sha(&fs::read(source).unwrap()),"programs":artifacts,"steps":steps});
+        "checked_bytes_sha256":sha(&fs::read("src/checked.cell").unwrap()),"signed_sha256":sha(&fs::read(source).unwrap()),"programs":artifacts,"steps":steps});
     write(&work.join("evidence.json"), &evidence);
 }
 

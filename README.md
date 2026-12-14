@@ -1,6 +1,6 @@
 # Nervina Time Scripts in CellScript
 
-**[0.40 signed deployment](research/current/)** — The two Type programs participate in six native or mixed creations and updates. The two Rust-only records stay outside native admission. Both SDKs preserve the signed Lock field and all trailing raw slots.
+**[Signed v16 deployment](research/admission/)** · The default build and both verification modes reproduce the same two deployed programs. Six signed creations and updates include native Types. Two transactions use only the original Types.
 
 This independent Grand Translation project implements the two time Types by [Nervina Labs](https://github.com/nervina-labs/ckb-time-scripts/tree/b76c7913a92e98bec880edacb20cec932a50c870), with upstream contributions by duanyytop and Dylan. The Rust reference is `b76c7913`. The [upstream license](licenses/Time-Scripts-MIT) and [new code license](LICENSE) are MIT.
 
@@ -22,13 +22,14 @@ Both actions take zero entry arguments. Ordinary wallet witnesses, empty continu
 
 ## Reproduce
 
-Use x86-64 Linux, Git, Bash, GNU utilities, curl, tar, xz, rustup, Clang, LLVM, libclang, a C++ toolchain, Make, Perl and pkg-config. Run from a checkout without spaces in its path. The commands fetch Zig 0.14.1 with a SHA-256 check and pinned sources and build the Rust references locally.
+Use x86-64 Linux, Node 22.18 or later, Git, Bash, GNU utilities, curl, tar, xz, rustup, Clang, LLVM, libclang, a C++ toolchain, Make, Perl and pkg-config. Run from a checkout without spaces in its path. The commands fetch Zig 0.14.1 with a SHA-256 check and pinned sources and build the Rust references locally.
 
 ```bash
 rustup toolchain install 1.97.1 --profile minimal --component rustfmt,clippy,llvm-tools-preview
 rustup toolchain install 1.74.0 --profile minimal
 rustup toolchain install nightly-2020-09-28 --profile minimal --target riscv64imac-unknown-none-elf
 ./scripts/check.sh
+./research/admission/replay.sh
 CARGO_PROFILE_DEV_DEBUG=0 cargo clippy --locked --all-targets -- -D warnings
 ./scripts/prepare.sh --node
 CARGO_PROFILE_DEV_DEBUG=0 cargo test --locked --manifest-path node/Cargo.toml -- --test-threads=1

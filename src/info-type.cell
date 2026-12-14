@@ -2,20 +2,22 @@
 // Independent implementation of Nervina Labs' time info, b76c7913.
 module time_scripts::info;
 
-private const INVALID_ARGS: u64 = 5;
-private const BAD_INFO_LENGTH: u64 = 6;
-private const BAD_INDEX_LENGTH: u64 = 7;
-private const MISSING_INFO: u64 = 8;
-private const WRONG_INDEX: u64 = 9;
-private const STALE_TIMESTAMP: u64 = 10;
-private const STALE_HEIGHT: u64 = 11;
-private const BAD_SINCE: u64 = 12;
-private const MISSING_INDEX: u64 = 13;
-private const TIMESTAMP_FLAG: u64 = 4611686018427387904;
+use cellscript::checked_bytes::same_present_type_args;
+
+const INVALID_ARGS: u64 = 5;
+const BAD_INFO_LENGTH: u64 = 6;
+const BAD_INDEX_LENGTH: u64 = 7;
+const MISSING_INFO: u64 = 8;
+const WRONG_INDEX: u64 = 9;
+const STALE_TIMESTAMP: u64 = 10;
+const STALE_HEIGHT: u64 = 11;
+const BAD_SINCE: u64 = 12;
+const MISSING_INDEX: u64 = 13;
+const TIMESTAMP_FLAG: u64 = 4611686018427387904;
 
 // Upstream selects update on an equal input code hash, even across
 // Script arguments. Actual group membership is checked separately.
-private fn is_update(code: Hash) -> bool {
+fn is_update(code: Hash) -> bool {
     let count = ckb::cell_count(source::input(0));
     for i in 0..count {
         let cell = source::input(i);
@@ -26,20 +28,16 @@ private fn is_update(code: Hash) -> bool {
     return false;
 }
 
-public action verify() -> u64 {
+pub action verify() -> u64 {
     let info = source::group_output(0);
     let head = source::output(0);
     if ckb::cell_count(info) == 0 { return MISSING_INFO; }
     let length = ckb::cell_data_size(info);
     if !is_update(ckb::cell_type_code_hash(info)) {
         if !ckb::cell_has_type(head) { return MISSING_INDEX; }
-        let size = ckb::cell_type_size(info);
-        if ckb::cell_type_size(head) != size { return INVALID_ARGS; }
-        // The first output supplies the arguments, with no code identity check.
-        for i in 53..size {
-            if ckb::cell_type_u8(head, i) != ckb::cell_type_u8(info, i) {
-                return INVALID_ARGS;
-            }
+        // Creation binds the args alone. The Type identities can differ.
+        if !same_present_type_args(source::output_view(0), source::group_output_view(0)) {
+            return INVALID_ARGS;
         }
         if length != 5 && length != 9 { return BAD_INFO_LENGTH; }
         return 0;

@@ -9,6 +9,7 @@ mkdir -p target
 sha256sum -c docs/oracle.sha256
 ./scripts/legacy.sh
 ./scripts/scenarios.sh
+cmp src/checked.cell .deps/cellscript/examples/checked-bytes/checked.cell
 cargo fmt --check
 cargo run --locked
 cmp docs/inventory.json target/inventory.json

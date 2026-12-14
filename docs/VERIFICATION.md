@@ -33,11 +33,11 @@ Each column gives Rust followed by CellScript. Cycles are summed over the same s
 
 | Program | Group cycles | ELF bytes | Stack bytes | Touched bytes | Code Cell CKB |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Index | 1,948,083 → 681,475 | 21,120 → 5,072 | 1,888 → 4,432 | 561,152 → 20,480 | 21,181 → 5,133 |
-| Info | 1,524,083 → 564,156 | 21,120 → 4,616 | 1,936 → 3,136 | 561,152 → 16,384 | 21,181 → 4,677 |
+| Index | 1,948,083 → 683,324 | 21,120 → 5,064 | 1,888 → 2,208 | 561,152 → 16,384 | 21,181 → 5,125 |
+| Info | 1,524,083 → 564,382 | 21,120 → 4,656 | 1,936 → 2,144 | 561,152 → 16,384 | 21,181 → 4,717 |
 
 All 92 selected groups used fewer cycles. Both native programs used more peak stack. Each instruction trace must agree with the authoritative cycle count and program digest. Occupied capacity assumes a code Cell with a 20-byte Lock argument and no Type. Actual deployment funding is independent. The [signed trials](SIGNED.md) include signature costs and a different transaction shape.
 
-The two CellScript files have 64 and 71 physical lines including comments. The corresponding Rust `entry.rs` files have 92 and 156, excluding startup and separate error modules. Both CellScript programs use ordinary private predicates and explicit byte reads. Keeping the same code-hash predicate in two independently compiled files creates a small maintenance cost. The Type Script argument offset and mixed byte orders must stay in sync with the wire format.
+The index and info entries have 57 and 69 lines including comments. Both import the same 284-line [byte library](../src/checked.cell). The corresponding Rust `entry.rs` files have 92 and 156, excluding startup and separate error modules. Both CellScript programs use ordinary private predicates and explicit byte reads. Keeping the same code-hash predicate in two independently compiled files creates a small maintenance cost. The library owns the Script header and OutPoint byte order. The info program reads its big-endian data after checking the two permitted lengths.
 
-The [compiler inventory](inventory.json) records 22 and 18 ProofPlan entries, 8 and 10 context reads, no process calls and zero strict issues on the public compiler. Both artifacts passed independent checking. The [development replay](../research/admission/README.md) compares two generated SDKs and signed transaction materialization. This evidence covers a finite sample and does not establish unrestricted protocol equivalence.
+The [compiler inventory](inventory.json) records 20 and 21 ProofPlan entries, 8 and 10 context reads, no process calls and zero strict issues on the public compiler. Both artifacts passed independent checking. The [development replay](../research/admission/README.md) compares two generated SDKs and signed transaction materialization. This evidence covers a finite sample and does not establish unrestricted protocol equivalence.

@@ -2,17 +2,19 @@
 // Independent implementation of Nervina Labs' time index, b76c7913.
 module time_scripts::index;
 
-private const SLOTS: u64 = 12;
-private const INVALID_ARGS: u64 = 5;
-private const MISSING_INDEX: u64 = 6;
-private const BAD_LENGTH: u64 = 7;
-private const BAD_COUNT: u64 = 8;
-private const BAD_INDEX: u64 = 9;
-private const BAD_SUCCESSOR: u64 = 10;
+use cellscript::checked_bytes::present_type_args_out_point;
+
+const SLOTS: u64 = 12;
+const INVALID_ARGS: u64 = 5;
+const MISSING_INDEX: u64 = 6;
+const BAD_LENGTH: u64 = 7;
+const BAD_COUNT: u64 = 8;
+const BAD_INDEX: u64 = 9;
+const BAD_SUCCESSOR: u64 = 10;
 
 // Upstream selects update on an equal input code hash, even across
 // Script arguments. Actual group membership is checked separately.
-private fn is_update(code: Hash) -> bool {
+fn is_update(code: Hash) -> bool {
     let count = ckb::cell_count(source::input(0));
     for i in 0..count {
         let cell = source::input(i);
@@ -23,23 +25,14 @@ private fn is_update(code: Hash) -> bool {
     return false;
 }
 
-// Molecule Script header plus the 36-byte OutPoint of absolute input 0.
-private fn valid_origin() -> bool {
-    let out = source::group_output(0);
-    if ckb::cell_type_size(out) != 89 { return false; }
+// The Type args must equal the packed OutPoint of absolute input zero.
+fn valid_origin() -> bool {
     let first = source::input(0);
-    let raw = ckb::script_hash(ckb::input_out_point_tx_hash(first)).0;
-    for i in 0..32 {
-        if ckb::cell_type_u8(out, 53 + i) as u64 != raw[i] as u64 { return false; }
-    }
-    let mut index: u64 = 0;
-    for i in 0..4 {
-        index = index * 256 + ckb::cell_type_u8(out, 88 - i) as u64;
-    }
-    return index == ckb::input_out_point_index(first) as u64;
+    let hash = ckb::input_out_point_tx_hash(first);
+    return present_type_args_out_point(source::group_output_view(0), hash.0, ckb::input_out_point_index(first));
 }
 
-public action verify() -> u64 {
+pub action verify() -> u64 {
     let out = source::group_output(0);
     let before = source::group_input(0);
     if ckb::cell_count(out) == 0 { return MISSING_INDEX; }

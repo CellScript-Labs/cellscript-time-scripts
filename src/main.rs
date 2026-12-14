@@ -48,6 +48,7 @@ fn main() {
         let digest = hex::encode(Sha256::digest(elf));
         println!("{name} {} bytes, {} check records, sha256 {digest}", elf.len(), plan.len());
         inventory.push(json!({"program":name,"elf_bytes":elf.len(),"elf_sha256":digest,"compiler":include_str!("../compiler.rev").trim(),
+            "checked_bytes_sha256":hex::encode(Sha256::digest(include_bytes!("checked.cell"))),
            "source_sha256":hex::encode(Sha256::digest(fs::read(src).unwrap())),"plan_sha256":hex::encode(Sha256::digest(serde_json::to_vec(&plan).unwrap())),
            "records":plan.len(),"effects":entry.effects,"strict_issues":strict.issue_count,"checker_accepted":true,"semantic_equivalence_claimed":false}));
     }

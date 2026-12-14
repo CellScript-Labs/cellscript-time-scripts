@@ -1,15 +1,15 @@
 # Reconstructing signed transactions with Recipe and ProtocolBundle
 
-The [recorded experiment](evidence.json) uses local development compiler [revision](compiler.rev) `c4a998a8` and [CKB SDK Rust](https://github.com/nervosnetwork/ckb-sdk-rust/tree/1fbf3d4c9b35ef90bdb9e6621a8d26edde6325ce). Each Type has a locked development package. The two generated ELFs exactly match the [public build](../../docs/inventory.json) and [signed node deployment](../../docs/SIGNED.md). The metadata is version-specific. The development artifacts carry 24 and 21 ProofPlan records. The replay checks full ordinary and independently verified plans and requires on-chain coverage. It also loads both generated TypeScript SDKs, encodes empty arguments and rejects a Lock entry selector for each Type.
+The [recorded experiment](evidence.json) uses [compiler `e98a6b3c`](compiler.rev) and [CKB SDK Rust](https://github.com/nervosnetwork/ckb-sdk-rust/tree/1fbf3d4c9b35ef90bdb9e6621a8d26edde6325ce). Each Type has a locked development package. The two generated ELFs exactly match the [public build](../../docs/inventory.json) and [signed node deployment](../../docs/SIGNED.md). The metadata is version-specific. The development artifacts carry 20 and 21 ProofPlan records. The replay checks full ordinary and independently verified plans and requires on-chain coverage. It also loads both generated TypeScript SDKs, encodes empty arguments and rejects a Lock entry selector for each Type.
 
-After the public checks, run from the repository root with Node 22.18 or later and a Git checkout containing the exact development commit.
+After the public checks, run from the repository root with Node 22.18 or later.
 
 ```bash
 node research/admission/check.mjs --records-only
-./research/admission/replay.sh /path/to/CellScript /path/to/ckb-sdk-rust
+./research/admission/replay.sh
 ```
 
-The SDK path is optional. The [setup](prepare.sh) uses pinned Git contents. The development compiler object may require a local checkout. Public CI checks the receipt and evidence relationships without recompiling this revision. The full command also regenerates the [admission records](src/main.rs) and requires an exact comparison.
+The [earlier admission study](https://github.com/CellScript-Labs/cellscript-time-scripts/tree/39168095fd4b5a352493a819e43b7875d91efd6a/research/admission) and the [separately pinned 0.40 trial](../current/) retain their own sources, ledgers and receipts. Use a full Git clone to reproduce those studies.
 
 | Deployment | Active CellScript groups per transaction | Developer and Architect |
 | --- | ---: | --- |

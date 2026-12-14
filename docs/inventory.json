@@ -1,7 +1,8 @@
 [
   {
+    "checked_bytes_sha256": "0dcc5f9f7dd797dfbd162cf40a8d018455122228809c22c8233d09da0a1dd074",
     "checker_accepted": true,
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "effects": {
       "context_reads": [
         {
@@ -56,18 +57,19 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 5072,
-    "elf_sha256": "81f17e92a01f3867cc7152ae6a7b00853b725635a1d50842007231ae3338ea91",
-    "plan_sha256": "04f3a3ae7a49258735f9aff66c06918b8935f720c67828492c6f7c18c5294c2e",
+    "elf_bytes": 5064,
+    "elf_sha256": "f72de556c7deeeba1e528020231530051338381abb087f828a4b30d6075a0079",
+    "plan_sha256": "a505787720ae2486a8850f5f75d683484fd39ced219fb3b55b445c37b46c018e",
     "program": "index-state-type",
-    "records": 22,
+    "records": 20,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "1ac1f771f9f475e7a60ff9d1eb4d4d547682b0ca6a6f7be5f9244316934c5011",
+    "source_sha256": "589bf3dae554d55304207bc9108422f89947f27216dbe1505a4fcba239848fbc",
     "strict_issues": 0
   },
   {
+    "checked_bytes_sha256": "0dcc5f9f7dd797dfbd162cf40a8d018455122228809c22c8233d09da0a1dd074",
     "checker_accepted": true,
-    "compiler": "1f465296582894c0269e890a6fd05c8f9fc1e1b8",
+    "compiler": "e98a6b3c80d199c7f690f345ae59c722c020971e",
     "effects": {
       "context_reads": [
         {
@@ -134,13 +136,13 @@
       "lifecycle_ops": [],
       "process_ops": []
     },
-    "elf_bytes": 4616,
-    "elf_sha256": "069de61b5cc3e72128393be1ccb7abc38979f459b4020a59e2863f484e726833",
-    "plan_sha256": "2bc564aef2f45ff968c005719aebfabb090876081960834b160a3986e6db74d4",
+    "elf_bytes": 4656,
+    "elf_sha256": "2417a5d4aad41658b0d95fabce9b3fe3b4122e8a99126b1148a23a4011e12b7b",
+    "plan_sha256": "3d13f68beb01722c6ac611d9f3e4a910cc0dc3ddcf8424e6bbda9d517d1cbdf6",
     "program": "info-type",
-    "records": 18,
+    "records": 21,
     "semantic_equivalence_claimed": false,
-    "source_sha256": "9570e337416681caf7e7e898cf9c81dcbf3da9dbc01ebf9dfda28c37763fec7a",
+    "source_sha256": "9981aa66ec3641f39248d03e11839e416f4d4ec73c76aacaa0b72029159a3c37",
     "strict_issues": 0
   }
 ]

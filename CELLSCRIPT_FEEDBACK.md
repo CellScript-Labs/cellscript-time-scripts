@@ -1,10 +1,22 @@
 # CellScript feedback
 
-## Authoring v16 · Migration evidence
+## Current build
+
+[Compiler e98a6b3c8](compiler.rev) builds the default [signed evidence](docs/SIGNED.md) and the [Developer and Architect replay](research/admission/). The checks compare the library source against the compiler checkout and record its digest.
+
+## TS-05 follow-up · Exact Type arguments
+
+[The pinned compiler](compiler.rev) supplies two [checked predicates](src/checked.cell). The [index](src/index-state-type.cell) compares the first input OutPoint in a single call. The [info program](src/info-type.cell) compares complete payloads even when the Type identities differ. The original field ordering and errors are unchanged. Run `./scripts/check.sh` to test all [86 paired cases](docs/paired.json), including each changed index byte, short and long arguments and the empty case.
+
+On the 54 index groups, a trial with a 32-byte prefix comparison and a four-byte little-endian `read_word` over the complete 36-byte window cost 1,028,348 cycles and an 11,848-byte ELF. The dedicated predicate used 683,324 cycles and 5,064 bytes. The [previous default](https://github.com/CellScript-Labs/cellscript-time-scripts/tree/39168095fd4b5a352493a819e43b7875d91efd6a/docs/paired.json) used 681,475 cycles and 5,072 bytes. Stack fell from 4,432 to 2,208 bytes. Prefer the specialized check when no caller needs a decoded value. The info peak dropped from 3,136 to 2,144 bytes while its ELF grew by 40 bytes. Deployment hashes changed.
+
+## Historical studies
+
+The notes below describe [the earlier release of this experiment](https://github.com/CellScript-Labs/cellscript-time-scripts/tree/39168095fd4b5a352493a819e43b7875d91efd6a), including its pinned programs, test runs and open questions. The [v16 syntax comparison](research/authoring-v16/) predates the source changes above.
 
 All 2 selected entries retained their ELF and EffectFacts digests. Rebuild the package interface, typed evidence and scheduling sidecars together. See the [pinned comparison and reproduction](research/authoring-v16/README.md). The scheduler now requires instance binding. Preserve the historical compiler pin when replaying earlier evidence.
 
-[Public revision](compiler.rev) `1f465296` and [development revision](research/admission/compiler.rev) `c4a998a8` have separate evidence. The issues below concern portability, interoperability and cost. The sampled verdicts agree.
+[Earlier public revision](https://github.com/CellScript-Labs/cellscript-time-scripts/tree/39168095fd4b5a352493a819e43b7875d91efd6a/compiler.rev) `1f465296` and [development revision](https://github.com/CellScript-Labs/cellscript-time-scripts/tree/39168095fd4b5a352493a819e43b7875d91efd6a/research/admission/compiler.rev) `c4a998a8` have separate evidence. The issues below concern portability, interoperability and cost. The sampled verdicts agree.
 
 ## TS-01 · High for a historical deployment · VM generation
 

@@ -6,7 +6,7 @@ resolver_model = "single-package-coordinate-v1"
 edition = "2027"
 name = "time-index-state-type"
 version = "0.1.0"
-source_hash = "45ad5ddb6e3114de3bb7aff5ce5180bba46190cab7ccf756874c1f7bccc4e514"
+source_hash = "2b760687e0e5049d0f93fca61283c9c42737fadb4ca0ea1642488cd27b079049"
 compiler_requirement = "=0.33.0-alpha.2"
 resolver_compiler_version = "0.33.0-alpha.2"
 

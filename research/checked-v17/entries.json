@@ -1,0 +1,38 @@
+[
+  {
+    "path": "src/index-state-type.cell",
+    "kind": "action",
+    "name": "verify",
+    "entry": "src_index-state-type.cell-verify",
+    "scope": "time-scripts",
+    "bytes": 4672,
+    "elf": "25c588fe8dd754a40dcec7f295cd95f356b29d2c6f48eb43100add5cedbffbe1",
+    "effects": "9098dca8b1e2dae13596e6d3f9ca19385b18d6b926a42186d12d8aec1bd8b436",
+    "plans": 20,
+    "proof": "f55d070f236951bd2139494eac4ad08ec8c254ad0637503468f3b51cbd52e75b",
+    "selectors": "9e9088322ede5d3b0322fb2ec929774eb951c4b23e3fd0211f9c2f088a555cec",
+    "tests": [
+      10,
+      0,
+      2
+    ]
+  },
+  {
+    "path": "src/info-type.cell",
+    "kind": "action",
+    "name": "verify",
+    "entry": "src_info-type.cell-verify",
+    "scope": "time-scripts",
+    "bytes": 4256,
+    "elf": "5c142b412a5632bce449d0f876472dd230e7ef3a6d3c1ab3c9ca13d8a69ac898",
+    "effects": "7da10b036814652bfae977bd18b77ba9974b2770786930340e5f387344a5a092",
+    "plans": 21,
+    "proof": "2941812c2d0c275ba65e13b35670b128459496a1c03a4f49a518a419c9a1fc98",
+    "selectors": "c6d86bf227afa3bb67c4d1b9dcc1c04214c6b36bbc2da4cc1fbff065190a681f",
+    "tests": [
+      10,
+      0,
+      2
+    ]
+  }
+]

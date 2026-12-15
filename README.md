@@ -2,7 +2,7 @@
 
 [Signed replay on 0.40](research/checked-v17/) covers 2 entries and 41 proof records in each admission mode. Both modes passed 20 generated SDK tests. The report identifies the programs exercised on a fresh local chain.
 
-**[Signed v16 deployment](research/admission/)** · The default build and both verification modes reproduce the same two deployed programs. Six signed creations and updates include native Types. Two transactions use only the original Types.
+Both default Types now use named v17 errors and schema-derived widths. The [current measurements](docs/VERIFICATION.md) and [eight signed transactions](docs/SIGNED.md) cover the new artifacts. The [v16 deployment](research/admission/) retains its original compiler and identities.
 
 This independent Grand Translation project implements the two time Types by [Nervina Labs](https://github.com/nervina-labs/ckb-time-scripts/tree/b76c7913a92e98bec880edacb20cec932a50c870), with upstream contributions by duanyytop and Dylan. The Rust reference is `b76c7913`. The [upstream license](licenses/Time-Scripts-MIT) and [new code license](LICENSE) are MIT.
 

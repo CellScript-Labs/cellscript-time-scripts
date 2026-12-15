@@ -2,15 +2,21 @@
 // Independent implementation of Nervina Labs' time index, b76c7913.
 module time_scripts::index;
 
+error IndexError {
+    InvalidArgs = 5,
+    MissingIndex = 6,
+    BadLength = 7,
+    BadCount = 8,
+    BadIndex = 9,
+    BadSuccessor = 10,
+}
+
 use cellscript::checked_bytes::present_type_args_out_point;
 
+struct IndexWire has fixed, serializable { position: u8, slots: u8, }
+const INDEX_BYTES: u64 = encoded_size::<IndexWire>();
+
 const SLOTS: u64 = 12;
-const INVALID_ARGS: u64 = 5;
-const MISSING_INDEX: u64 = 6;
-const BAD_LENGTH: u64 = 7;
-const BAD_COUNT: u64 = 8;
-const BAD_INDEX: u64 = 9;
-const BAD_SUCCESSOR: u64 = 10;
 
 // Upstream selects update on an equal input code hash, even across
 // Script arguments. Actual group membership is checked separately.
@@ -35,23 +41,23 @@ fn valid_origin() -> bool {
 pub action verify() -> u64 {
     let out = source::group_output(0);
     let before = source::group_input(0);
-    if ckb::cell_count(out) == 0 { return MISSING_INDEX; }
+    require ckb::cell_count(out) != 0 else IndexError::MissingIndex;
     let update = is_update(ckb::cell_type_code_hash(out));
     if update {
-        if ckb::cell_count(before) == 0 { return MISSING_INDEX; }
-        if ckb::cell_data_size(before) != 2 { return BAD_LENGTH; }
-        if ckb::cell_data_u8(before, 0) as u64 >= SLOTS { return BAD_INDEX; }
-        if ckb::cell_data_u8(before, 1) as u64 != SLOTS { return BAD_COUNT; }
+        require ckb::cell_count(before) != 0 else IndexError::MissingIndex;
+        require ckb::cell_data_size(before) == INDEX_BYTES else IndexError::BadLength;
+        require (ckb::cell_data_u8(before, 0) as u64) < SLOTS else IndexError::BadIndex;
+        require ckb::cell_data_u8(before, 1) as u64 == SLOTS else IndexError::BadCount;
     } else {
-        if !valid_origin() { return INVALID_ARGS; }
+        require valid_origin() else IndexError::InvalidArgs;
     }
-    if ckb::cell_data_size(out) != 2 { return BAD_LENGTH; }
+    require ckb::cell_data_size(out) == INDEX_BYTES else IndexError::BadLength;
     let value = ckb::cell_data_u8(out, 0) as u64;
-    if value >= SLOTS { return BAD_INDEX; }
-    if ckb::cell_data_u8(out, 1) as u64 != SLOTS { return BAD_COUNT; }
+    require value < SLOTS else IndexError::BadIndex;
+    require ckb::cell_data_u8(out, 1) as u64 == SLOTS else IndexError::BadCount;
     if update {
         let prior = ckb::cell_data_u8(before, 0) as u64;
-        if (prior + 1) % SLOTS != value { return BAD_SUCCESSOR; }
+        require (prior + 1) % SLOTS == value else IndexError::BadSuccessor;
     }
     return 0;
 }

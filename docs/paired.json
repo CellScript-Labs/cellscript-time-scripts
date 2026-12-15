@@ -8,11 +8,11 @@
       "sha256": "3c52c34b8cd43fb6021d55e5c1586b33a096aa143e1df8e084d1c866c5bd15b6"
     },
     {
-      "code_cell_shannons": 512500000000,
-      "elf_bytes": 5064,
+      "code_cell_shannons": 478100000000,
+      "elf_bytes": 4720,
       "name": "index-state-type",
       "native": true,
-      "sha256": "f72de556c7deeeba1e528020231530051338381abb087f828a4b30d6075a0079"
+      "sha256": "11632f7c4a74bf522461875411c618ba6b75154009761ad17faf784dc05ec5c2"
     },
     {
       "code_cell_shannons": 2118100000000,
@@ -22,11 +22,11 @@
       "sha256": "398175cdfd387d5b5a5bb6162f4c5c055aa1764405a9ffddd51e881356e2fc46"
     },
     {
-      "code_cell_shannons": 471700000000,
-      "elf_bytes": 4656,
+      "code_cell_shannons": 432500000000,
+      "elf_bytes": 4264,
       "name": "info-type",
       "native": true,
-      "sha256": "2417a5d4aad41658b0d95fabce9b3fe3b4122e8a99126b1148a23a4011e12b7b"
+      "sha256": "19994df0b97e4c3fab256a078c08dedfb69ddbddc7a5be1aad3531d8ab53c25e"
     }
   ],
   "pairs": [
@@ -35,14 +35,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "bc08a69d25786fc01803c1cfe6666d92461e69a3cafaa61f4ea96772065fe15a"
+        "tx_sha256": "788a1386c7083bc673b97541b1561d7fd38a524a81edcc72c62010b0af8de14a"
       },
       "rust": {
         "index": {
@@ -62,14 +62,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "78a58b5f9ad3f783eae3122c55a18f6767923034ed4aa40ca93198cc8e404e2e"
+        "tx_sha256": "c40c83345fdb764384a3f68e1e0558519edc8f88b15a8eb2c21ebf3e5b93c77e"
       },
       "rust": {
         "index": {
@@ -89,14 +89,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "c59226ba2001d2e48208ec293b6e497e0d3238393c8bbe160170f340b0166670"
+        "tx_sha256": "35f393dd4aeded6dbe788a08a7428f175b980f6814abc2cde6a4379896923a6a"
       },
       "rust": {
         "index": {
@@ -116,14 +116,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "bc08a69d25786fc01803c1cfe6666d92461e69a3cafaa61f4ea96772065fe15a"
+        "tx_sha256": "788a1386c7083bc673b97541b1561d7fd38a524a81edcc72c62010b0af8de14a"
       },
       "rust": {
         "index": {
@@ -143,14 +143,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "07ec2dad7da67c458e90f08caf34fa7b21606d825868826ac8f0f857fa2a74df"
+        "tx_sha256": "04cfd67fefa7a2f0e1ba6428d5c6809c09ce02f9ab2517f71752fea0a240c2b3"
       },
       "rust": {
         "index": {
@@ -170,14 +170,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "c59226ba2001d2e48208ec293b6e497e0d3238393c8bbe160170f340b0166670"
+        "tx_sha256": "35f393dd4aeded6dbe788a08a7428f175b980f6814abc2cde6a4379896923a6a"
       },
       "rust": {
         "index": {
@@ -197,14 +197,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "81a41a3cc9f4ffafd1045c573b59fd6022ae3b884a5c6cd7f918d5395a190e41"
+        "tx_sha256": "7da18b91bce91574a1462a5edbf45c7923166d180ac45d437680d10343912197"
       },
       "rust": {
         "index": {
@@ -224,14 +224,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "07ec2dad7da67c458e90f08caf34fa7b21606d825868826ac8f0f857fa2a74df"
+        "tx_sha256": "04cfd67fefa7a2f0e1ba6428d5c6809c09ce02f9ab2517f71752fea0a240c2b3"
       },
       "rust": {
         "index": {
@@ -251,14 +251,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "08294f6822716d45e37f9912c4b97c9080196961ca5cfcddf6d5c0e5c77bfdf6"
+        "tx_sha256": "8d7b23634ec217a53c4a6668d641e44ded568a4f174afb810ea18017d4f6035f"
       },
       "rust": {
         "index": {
@@ -278,14 +278,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "81a41a3cc9f4ffafd1045c573b59fd6022ae3b884a5c6cd7f918d5395a190e41"
+        "tx_sha256": "7da18b91bce91574a1462a5edbf45c7923166d180ac45d437680d10343912197"
       },
       "rust": {
         "index": {
@@ -305,14 +305,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "36d5cd00441bb0a6097c8ebbed61634890518a5e97c45fba063e4ee944b59f27"
+        "tx_sha256": "269c622d49c2a7b30842e6eb51ff1cfd6e0386a855688643225b391a685ef183"
       },
       "rust": {
         "index": {
@@ -332,14 +332,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "08294f6822716d45e37f9912c4b97c9080196961ca5cfcddf6d5c0e5c77bfdf6"
+        "tx_sha256": "8d7b23634ec217a53c4a6668d641e44ded568a4f174afb810ea18017d4f6035f"
       },
       "rust": {
         "index": {
@@ -359,14 +359,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "31a89052c55437d57bc7df6f2dcb02c69848afbbdb06f415920563996fee091c"
+        "tx_sha256": "08e18e5b2bf8c9b01025ce0bfae5fb9e20f410de920dad66820736e91229a53f"
       },
       "rust": {
         "index": {
@@ -386,14 +386,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "36d5cd00441bb0a6097c8ebbed61634890518a5e97c45fba063e4ee944b59f27"
+        "tx_sha256": "269c622d49c2a7b30842e6eb51ff1cfd6e0386a855688643225b391a685ef183"
       },
       "rust": {
         "index": {
@@ -413,14 +413,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "33f63163c4a0bc5d32daf8e6099c14815c2a032fb8262eabf03fb4d6e8092f22"
+        "tx_sha256": "e2016c4b4dc77d735f883c17eae134217c2be8bb30643c921c30d3fec82cdc2b"
       },
       "rust": {
         "index": {
@@ -440,14 +440,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "31a89052c55437d57bc7df6f2dcb02c69848afbbdb06f415920563996fee091c"
+        "tx_sha256": "08e18e5b2bf8c9b01025ce0bfae5fb9e20f410de920dad66820736e91229a53f"
       },
       "rust": {
         "index": {
@@ -467,14 +467,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "2c2ac16e010f35cd584c93a7d07635f336cabdefaa7a40ac9b3bc053f58596fd"
+        "tx_sha256": "0e60ced0b7fff455f87b3ec3877974593169f6a223ef2b413d3a794fc9dba7b2"
       },
       "rust": {
         "index": {
@@ -494,14 +494,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "33f63163c4a0bc5d32daf8e6099c14815c2a032fb8262eabf03fb4d6e8092f22"
+        "tx_sha256": "e2016c4b4dc77d735f883c17eae134217c2be8bb30643c921c30d3fec82cdc2b"
       },
       "rust": {
         "index": {
@@ -521,14 +521,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "8ecc27f6b13c35f5d297f083a0470402ac923f7a6c7dc8b2fc208497a628dbef"
+        "tx_sha256": "f8a2f1cdb82f282bbdb406cb101a2ba2b96837913d8e4e2471df75ac6f8ea1c8"
       },
       "rust": {
         "index": {
@@ -548,14 +548,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "2c2ac16e010f35cd584c93a7d07635f336cabdefaa7a40ac9b3bc053f58596fd"
+        "tx_sha256": "0e60ced0b7fff455f87b3ec3877974593169f6a223ef2b413d3a794fc9dba7b2"
       },
       "rust": {
         "index": {
@@ -575,14 +575,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "d06c2302527b6662934ba0cec40293d21c589ad7081e549236a1f62295bc8085"
+        "tx_sha256": "3aa02d5737a99dd3e6fc6bcb340943440eb537e769977751e26fc1562795c40b"
       },
       "rust": {
         "index": {
@@ -602,14 +602,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "8ecc27f6b13c35f5d297f083a0470402ac923f7a6c7dc8b2fc208497a628dbef"
+        "tx_sha256": "f8a2f1cdb82f282bbdb406cb101a2ba2b96837913d8e4e2471df75ac6f8ea1c8"
       },
       "rust": {
         "index": {
@@ -629,14 +629,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 410,
-        "tx_sha256": "78a58b5f9ad3f783eae3122c55a18f6767923034ed4aa40ca93198cc8e404e2e"
+        "tx_sha256": "c40c83345fdb764384a3f68e1e0558519edc8f88b15a8eb2c21ebf3e5b93c77e"
       },
       "rust": {
         "index": {
@@ -656,14 +656,14 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12912,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12817,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "d06c2302527b6662934ba0cec40293d21c589ad7081e549236a1f62295bc8085"
+        "tx_sha256": "3aa02d5737a99dd3e6fc6bcb340943440eb537e769977751e26fc1562795c40b"
       },
       "rust": {
         "index": {
@@ -683,14 +683,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 15088,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14464,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 17195,
+        "transaction_cycles": 16571,
         "tx_bytes": 366,
-        "tx_sha256": "41914455723953df4c0f8e2a1a83c1dd02d3535d9d94cab8a6ee9afb6749a2ef"
+        "tx_sha256": "c5914db24505cd562defa2135aa2ccf43d1fa9569207da0128570350f83c8165"
       },
       "rust": {
         "index": {
@@ -710,14 +710,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 15088,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14464,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 17195,
+        "transaction_cycles": 16571,
         "tx_bytes": 366,
-        "tx_sha256": "e2f48c03e337732dfde5623db1621fee9a0ffb93d273a7c5276133e87055a71b"
+        "tx_sha256": "bda4057421a57dc9f00978f5385904e586aba8c216c6e5bc03b72e1825a14858"
       },
       "rust": {
         "index": {
@@ -737,14 +737,14 @@
       "cellscript": {
         "index": {
           "exit": 7,
-          "group_cycles": 14303,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 13643,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 364,
-        "tx_sha256": "741a0407412c80175de68b89bb3de0267b6fcbe3141ad6b8f13d088af82428b8"
+        "tx_sha256": "6970f6bf7f4bc6fb155078f12bca1071665b5126d0db9f44f47734c9da2e5ec0"
       },
       "rust": {
         "index": {
@@ -764,14 +764,14 @@
       "cellscript": {
         "index": {
           "exit": 7,
-          "group_cycles": 14303,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 13643,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 365,
-        "tx_sha256": "29b31bff0612bbb5dda7f705db8d8b3900adf3e9d5656c80ebdad669ac96bf9f"
+        "tx_sha256": "787fa9ae3b18e5afb16d318b5e08db0ec8890e5dae9841f291ef83681a2d655e"
       },
       "rust": {
         "index": {
@@ -791,14 +791,14 @@
       "cellscript": {
         "index": {
           "exit": 7,
-          "group_cycles": 14303,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 13643,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 367,
-        "tx_sha256": "5983cc8f8ceda8dbe9cbcad5ce63e59bbd7933de7d8a17ca27ebd8d1f2f80b00"
+        "tx_sha256": "d8bc441941b8b49685dd108df45083456a14db202bfb8083c9dc1287c5d6ed48"
       },
       "rust": {
         "index": {
@@ -818,14 +818,14 @@
       "cellscript": {
         "index": {
           "exit": 9,
-          "group_cycles": 15007,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14358,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "08548f7ebfbd4b5be00231e88b05264d169c80eb21b8570fd72f5f527f887f2e"
+        "tx_sha256": "4817eac781f8023666572d3b087fceeb32db43fa95a53b08a4729eb777ca847e"
       },
       "rust": {
         "index": {
@@ -845,14 +845,14 @@
       "cellscript": {
         "index": {
           "exit": 9,
-          "group_cycles": 15007,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14358,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "d870295e264a3cccbfa7ef34f63494d9885ffd15d20ef33f80fe6f07665927f7"
+        "tx_sha256": "f87abd0ae998fc7f80db856315a76d42f2def91e9d1e6cc59202fcef86fd70af"
       },
       "rust": {
         "index": {
@@ -872,14 +872,14 @@
       "cellscript": {
         "index": {
           "exit": 8,
-          "group_cycles": 15080,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14434,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "1cc73bdd86ddb2110b4d782cb808797e2c805f87a1b34c30a555f1b56dc80510"
+        "tx_sha256": "23e4b180d3a2fb87683cc1bfd2d74be7d20b14cc28e043e5520fad27d231060e"
       },
       "rust": {
         "index": {
@@ -899,14 +899,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 9625,
-          "script_hash": "600ecf530dae69518edb6bd73da979a3daae7906b94c17ba2a10178ea84672ab",
-          "stack_bytes": 2208,
+          "group_cycles": 8879,
+          "script_hash": "a14cd008e32397dd5fc46ea8a342e509f0ea1e32b89642474d33e029e891cd6d",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "9e2f6f43fa3370f1f5c0aff8490bcc7ee697b91b82aa2c1f293e6202fde361ac"
+        "tx_sha256": "dc5ff0dc07775aa4e047ab479571c429325adcc07ec3fc1d70abfd17ceb8c8ab"
       },
       "rust": {
         "index": {
@@ -926,14 +926,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 9742,
-          "script_hash": "47a4c4ae25041255522c9e6168902fa280009f14afd50284925b97d09cf5b235",
-          "stack_bytes": 2208,
+          "group_cycles": 8996,
+          "script_hash": "823e370eff781a32b126a5655734a391a3b29358e1ac1f1033db3f4b86a68bb6",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "1a12b0e0ca0ee573207af89c0a2b275004223da53210053b78c269940eca0a8f"
+        "tx_sha256": "e72c2cb45f5e6f6777265dd367170dd2391982d99a137618a8bf84785848b03f"
       },
       "rust": {
         "index": {
@@ -953,14 +953,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 13252,
-          "script_hash": "3bece28b17227fa332dc8f489f45190085a1fa97ed3dd7ab30f82cd8b4ab7695",
-          "stack_bytes": 2208,
+          "group_cycles": 12506,
+          "script_hash": "9515f25c13b45687e734e8ee56a4a130971e3d9b8327aa1e8a723d222057fce6",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "e990a7fff7ff953d1c5e9e6ec31d228d11d84c879c30c8864c4de5eec1fc7b6e"
+        "tx_sha256": "9df4c44393ba0f92ba9fc264965cc8963f671fa2a219d4e86457acad49afafbf"
       },
       "rust": {
         "index": {
@@ -980,14 +980,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 13737,
-          "script_hash": "5a4124bcab0f7f060f35128521a4812ab8048e67adc19a332f1e3a55498abeab",
-          "stack_bytes": 2208,
+          "group_cycles": 12667,
+          "script_hash": "efc48d9645cc05f3c6269bd2b84e09706b1645cbbd139fdf4aba21f03fd851ce",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "f62a916d6518bda2df3d8b2eda541e0aad5279e1c46c9b1805e00c876c3ac66d"
+        "tx_sha256": "21724fff06e5d8e22ad559ab38c884227de36398291a8136694ee639a77b0b59"
       },
       "rust": {
         "index": {
@@ -1007,14 +1007,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 13737,
-          "script_hash": "cf36bfb0a14908e27d0fc853ccceb5189fc40bb02f6cc6a428a6b1efb76f38c3",
-          "stack_bytes": 2208,
+          "group_cycles": 12797,
+          "script_hash": "dc6be01e5be277cc1b2bf73dda6742524be1782ed21a6e5b325e1b54a5f44ee0",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "1742015d288ae85d09d52213d2583ee55e394860ec2dc49556a592009c62c63e"
+        "tx_sha256": "3fd0219012bb2c1c518fd89842ff19669c719d1e5a91bd85fe82a0ba2805ecff"
       },
       "rust": {
         "index": {
@@ -1034,14 +1034,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 13737,
-          "script_hash": "065c09376bfbb7eab0b9fb9d1bcb52367e5b6be934313b52f32cc63f484799ed",
-          "stack_bytes": 2208,
+          "group_cycles": 12927,
+          "script_hash": "846dd250513ac1f19b15ec15d30a0ffd926204fd94d8f3f6d0a83142b9e056da",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "64fee1bc0dadc4c0781339e14abd9c49543181dfb73bb0bbf5248c6846dfb494"
+        "tx_sha256": "41f5a8514f3b3ba0528ff55932b51c6648f313835048752901de2cc8c2fe6f28"
       },
       "rust": {
         "index": {
@@ -1061,14 +1061,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 13737,
-          "script_hash": "4c06c2b614f212a3282470ffb4acbab001b504555adbeefb29da638aed32ddeb",
-          "stack_bytes": 2208,
+          "group_cycles": 13057,
+          "script_hash": "be2ffedc7c559a389a36917ec9dd0df9af12b9491c4102f1493bf86769ea5139",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 366,
-        "tx_sha256": "b3fb59b380d6779380d11752be9dcfc698b5a8f2e53119d17b61f745b6268a1c"
+        "tx_sha256": "ce4020f26de7c392449f1c1ce40328d314e6cb77bfa3335b1e125e3f25d9ef0f"
       },
       "rust": {
         "index": {
@@ -1088,14 +1088,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 8882,
-          "script_hash": "91a91069d88582250c15d048dcc866ccd76a7b1df67325e5b98ea9449ecf1a23",
-          "stack_bytes": 2208,
+          "group_cycles": 8740,
+          "script_hash": "6c5ffe899df6d871886ac18ac361cafd08f8ef271c51399f5dbcbfd0bb2ba863",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 330,
-        "tx_sha256": "479d030df3491636db67584fcd111c86e0791c09602a6f8666fd041f03b160db"
+        "tx_sha256": "0bcc1d39e64e13dc83f09d4b59274a824e13acbbea6e711b957917c2bfe6fed0"
       },
       "rust": {
         "index": {
@@ -1115,14 +1115,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 8882,
-          "script_hash": "577f0c2662f96c39a30df635a82b1886a4c1a6ee0021d548007ca0425c424e5a",
-          "stack_bytes": 2208,
+          "group_cycles": 8748,
+          "script_hash": "d3a3d16324b5d5fe42f831e43ff3a3b42f89a4c82d3664628d74003bf3f527da",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 365,
-        "tx_sha256": "2b72f0f1d7f6476fa62eb0ab97d84bb1f1da8b3f36955fc46a84c5971b38cac9"
+        "tx_sha256": "78cb278be1fbf8dfbd345a1a67a3f37dbd03beb4242e6ea00e96c0ea4b6a120d"
       },
       "rust": {
         "index": {
@@ -1142,14 +1142,14 @@
       "cellscript": {
         "index": {
           "exit": 5,
-          "group_cycles": 8882,
-          "script_hash": "e63ab3fbc777c2e98bb1c8be76544d00ae816c0f603e1fb55a1f5e00e605e294",
-          "stack_bytes": 2208,
+          "group_cycles": 8749,
+          "script_hash": "ded2e72efe635cac308dd56e778fc00b4c314391638f67e2a015bb1bf2ff50f7",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 367,
-        "tx_sha256": "72cd7917bcaa248179fb5a14acae19fb01c12d33a5912e024946945f1852f4c7"
+        "tx_sha256": "182336207a8d1de39fe16b067b5108b742b3a69198a612c9fa60450fa85d1f68"
       },
       "rust": {
         "index": {
@@ -1169,14 +1169,14 @@
       "cellscript": {
         "index": {
           "exit": 7,
-          "group_cycles": 10694,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 10561,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 408,
-        "tx_sha256": "54b9812213327d47e211df1e587923fcb487c0a798039ab0b0686f04bc4eea99"
+        "tx_sha256": "05dfa43b2125351169f254f3338b376055667bec69fdd0a80ac2cb96df70727a"
       },
       "rust": {
         "index": {
@@ -1196,14 +1196,14 @@
       "cellscript": {
         "index": {
           "exit": 9,
-          "group_cycles": 11367,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 11248,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 408,
-        "tx_sha256": "54b9812213327d47e211df1e587923fcb487c0a798039ab0b0686f04bc4eea99"
+        "tx_sha256": "05dfa43b2125351169f254f3338b376055667bec69fdd0a80ac2cb96df70727a"
       },
       "rust": {
         "index": {
@@ -1223,14 +1223,14 @@
       "cellscript": {
         "index": {
           "exit": 8,
-          "group_cycles": 11440,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 11324,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 410,
-        "tx_sha256": "1525fa31be8e3a935be39da35052c8157b570520e3b201d30c51cfc99a1fe17b"
+        "tx_sha256": "0d5b4aee4b8fa80fdb808e375b1f1db8c83c1c22d8060f5019d9638d1aff1549"
       },
       "rust": {
         "index": {
@@ -1250,14 +1250,14 @@
       "cellscript": {
         "index": {
           "exit": 6,
-          "group_cycles": 2384,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2176,
+          "group_cycles": 2259,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2160,
           "touched_bytes": 16384
         },
         "transaction_cycles": null,
         "tx_bytes": 319,
-        "tx_sha256": "c45c540b32ea9c795390c13ab48687d874e36e6fcee6e8b986df838779e80cd6"
+        "tx_sha256": "2b4fa959904a57db3ec5dac26cf43b7addab6544b926013ac9a72bb96268f4e0"
       },
       "rust": {
         "index": {
@@ -1277,14 +1277,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12909,
-          "script_hash": "91a91069d88582250c15d048dcc866ccd76a7b1df67325e5b98ea9449ecf1a23",
-          "stack_bytes": 2208,
+          "group_cycles": 12842,
+          "script_hash": "6c5ffe899df6d871886ac18ac361cafd08f8ef271c51399f5dbcbfd0bb2ba863",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 15016,
+        "transaction_cycles": 14949,
         "tx_bytes": 374,
-        "tx_sha256": "3cff6fb7696a10f98c1489b84d66e875755a339159993ad0bbd20d98ac8b9d38"
+        "tx_sha256": "53a0f016c15dd18dada335e0d233c5b91635ee7aab8df906645d283e0da8b8d5"
       },
       "rust": {
         "index": {
@@ -1304,14 +1304,14 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 15627,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 15003,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
-        "transaction_cycles": 17734,
+        "transaction_cycles": 17110,
         "tx_bytes": 545,
-        "tx_sha256": "f98cc5f893c48c12160038d55265c361821a1be8f29b09202acd512de401b0a1"
+        "tx_sha256": "5b158f3f747435e51ac20aa22d7c0dbfbb5a353b5a973182d7104d0adf25c230"
       },
       "rust": {
         "index": {
@@ -1331,14 +1331,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16610,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16138,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 20824,
+        "transaction_cycles": 20352,
         "tx_bytes": 549,
-        "tx_sha256": "1a15ded878b09f8a2690b7df0331a367da00b9749b246cffa1c4e31e98abd9b4"
+        "tx_sha256": "68202a86745f8121912e0be9a8f2c31101eb835184272f52abbbe1b46b5381bc"
       },
       "rust": {
         "info": {
@@ -1358,14 +1358,14 @@
       "cellscript": {
         "info": {
           "exit": 13,
-          "group_cycles": 7006,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 6868,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 464,
-        "tx_sha256": "92acef088dd85697c8ca9a236fcf4837738d778948474630af2049fe7be993fe"
+        "tx_sha256": "2d53f603cdc4f8b0cf53e458ac7694066bd629e961161c0f3e946a336f6c7646"
       },
       "rust": {
         "info": {
@@ -1385,14 +1385,14 @@
       "cellscript": {
         "info": {
           "exit": 5,
-          "group_cycles": 16587,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16102,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 553,
-        "tx_sha256": "97a72f259c8f0ebfec7d6593481302b0ff4633765bd94d9e22e8b55f8878d995"
+        "tx_sha256": "5fb6a7df96a68ea38a2b811ed5dd3bef5f08ffa5965008ad0ca551388b53ba33"
       },
       "rust": {
         "info": {
@@ -1412,14 +1412,14 @@
       "cellscript": {
         "info": {
           "exit": 6,
-          "group_cycles": 16619,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16128,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 552,
-        "tx_sha256": "44a3ca37efdb422c3b8ae91b50108aa7ea1bc0d4a3c180b3eac68fed4cc294e2"
+        "tx_sha256": "a556b49b36d094511d5eec8dd71711e80e634a37cc2517a04842095174d298d4"
       },
       "rust": {
         "info": {
@@ -1439,14 +1439,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16619,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16141,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18726,
+        "transaction_cycles": 18248,
         "tx_bytes": 373,
-        "tx_sha256": "b3eb88d1ca4c31487e64b5c80c466070e485e108c54029b92a678ab49a1d76f6"
+        "tx_sha256": "eb752e8b4cae827c444bad93e71e7e468b229631ef3f22a7c9443d4c89f6a1ba"
       },
       "rust": {
         "info": {
@@ -1466,14 +1466,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 8242,
-          "script_hash": "56f6575799b732ce977ab77d30d8686d26e40d64e40279cf8cbf78e3d58cdcfd",
+          "group_cycles": 8162,
+          "script_hash": "656f7db27431b2226d53d7ebeec689b3a9cf07222028574915d4c458c28a62e8",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 12456,
+        "transaction_cycles": 12376,
         "tx_bytes": 477,
-        "tx_sha256": "db192d3dae8ae709d291e3313eee8762f26503b4ede42ffe2bc59c949f966c54"
+        "tx_sha256": "b98e1a1174aa9922548487c3200090e08c7ef70b7d0ee84b29d8f5b210805d18"
       },
       "rust": {
         "info": {
@@ -1493,14 +1493,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 17149,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16677,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 21363,
+        "transaction_cycles": 20891,
         "tx_bytes": 730,
-        "tx_sha256": "eb463f1d55db45e44ea3c67a96185d4180c7aa36173e350e0dd512a829079b0f"
+        "tx_sha256": "55bd1dadff0a90f934b550c11a81d6d9e75653aa1769fa04be168e3cd94aaa8d"
       },
       "rust": {
         "info": {
@@ -1520,14 +1520,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 15251,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15198,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 17358,
+        "transaction_cycles": 17305,
         "tx_bytes": 504,
-        "tx_sha256": "82cdd04579edb1341a072424baeb8fa39e4439e41a29294b9f4a55621cbb80c4"
+        "tx_sha256": "603fdd4395a4eb5944098f92bf8cb3fd71073de2f42f778b04617fb57306feb6"
       },
       "rust": {
         "info": {
@@ -1547,14 +1547,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 15251,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15198,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 17358,
+        "transaction_cycles": 17305,
         "tx_bytes": 504,
-        "tx_sha256": "dac6706f29263119326e679dc6533c607531a4f11500463bbab33a5a6a87ccdb"
+        "tx_sha256": "683be23a0707b1be1ed60b733b70d32f60b79120d5316435358111ce9f72643e"
       },
       "rust": {
         "info": {
@@ -1574,14 +1574,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 15251,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15198,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 17358,
+        "transaction_cycles": 17305,
         "tx_bytes": 504,
-        "tx_sha256": "0eb2f736d5ebce96fbd53460e56fcfbe64eda07e2ab6d5500e594194afc0e5f8"
+        "tx_sha256": "5871f256054710f2ce6d787059eb88e86570c18af24c7d394762e88a9ce48b18"
       },
       "rust": {
         "info": {
@@ -1601,14 +1601,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 15251,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15198,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 17358,
+        "transaction_cycles": 17305,
         "tx_bytes": 504,
-        "tx_sha256": "af493762077f651d40a0b5eb9eff232b0314b292d004a62d719d070874535702"
+        "tx_sha256": "ca5eb8289ad78d0aca7dd21fb7e09074d3b06fb9c99b442443026f3d75a07c0f"
       },
       "rust": {
         "info": {
@@ -1628,14 +1628,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 15251,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15198,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 17358,
+        "transaction_cycles": 17305,
         "tx_bytes": 504,
-        "tx_sha256": "9b0621493771f9250a52ee7964785f07898a6bf0651a2af93f9168190229f602"
+        "tx_sha256": "d117e6c63c1f30489d6135d358dca6f0b2286c9ef5d55e6b39c5642387785abd"
       },
       "rust": {
         "info": {
@@ -1655,14 +1655,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "87fb507c93acc64810b0486e491f2480fda4ce4c5c565fa98697b0ce34a0a2b2"
+        "tx_sha256": "a9cdb980a95239186e1335c0183da4ffad5ce52a3d9229dcfcad09636b17387e"
       },
       "rust": {
         "info": {
@@ -1682,14 +1682,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "36cc7d8fbf1b623ff27e1b8b8966eaccebfc41467a9899fc1bd5fb007771bfd7"
+        "tx_sha256": "ca98f9111bae1fdbbba19b8d1fb2f9ff38fa2a9192c43509c005814d9590d84d"
       },
       "rust": {
         "info": {
@@ -1709,14 +1709,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "28907217a1fe35bc89b919b22d0c7ee16ea85ca7b4891414dbc31aaaa79cc93a"
+        "tx_sha256": "827f32988299fc2382a2dc32e7d14634fb9510a0151e9d5a151f06940cd93eff"
       },
       "rust": {
         "info": {
@@ -1736,14 +1736,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "8624318b06315d809e43dfc9e1028a72ea92d1df068d2eb021405fb63eb399c3"
+        "tx_sha256": "f39cc5227fdb8776a8b9dca3de16aefc4f356a92c46b33e772bc5dc68afd4744"
       },
       "rust": {
         "info": {
@@ -1763,14 +1763,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "9c1a30b80ddb0c52b291a71f130315b509bb6724eee610e3b916d3b8f02c5cf3"
+        "tx_sha256": "7c9c319cc594de40f2bf71ac5d958f63aeee9dcf82ae19301e42fb0dad3c0a4d"
       },
       "rust": {
         "info": {
@@ -1790,14 +1790,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "c7ec63c6f9b0612032e3303204bfeddebec56fc45b9f4a1b2e66379f7c46d387"
+        "tx_sha256": "6216a294f4afaa1b54a5226820692f976949069a1c38f2f9379dfaa82ee782f3"
       },
       "rust": {
         "info": {
@@ -1817,14 +1817,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16192,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 18323,
+        "transaction_cycles": 18299,
         "tx_bytes": 508,
-        "tx_sha256": "d1cdfe91045b3b48db4368ab88f6bbb83309db2fd05079cece3194a5514f67f1"
+        "tx_sha256": "3e9e199569d35484d3411a0e427125c7e166283601f51f6a45d580f00b68a171"
       },
       "rust": {
         "info": {
@@ -1844,14 +1844,14 @@
       "cellscript": {
         "info": {
           "exit": 10,
-          "group_cycles": 15237,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15162,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 504,
-        "tx_sha256": "82cdd04579edb1341a072424baeb8fa39e4439e41a29294b9f4a55621cbb80c4"
+        "tx_sha256": "603fdd4395a4eb5944098f92bf8cb3fd71073de2f42f778b04617fb57306feb6"
       },
       "rust": {
         "info": {
@@ -1871,14 +1871,14 @@
       "cellscript": {
         "info": {
           "exit": 10,
-          "group_cycles": 15237,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15162,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 504,
-        "tx_sha256": "58b42fb6fb84e3b6f2cfb93be6becda901bcff84b77c1556036a6b5e568a6b18"
+        "tx_sha256": "b731257a5fd28adf10c4e0b7ca0f59ce7a7ea9f501d36dc34d78400d00eda7d6"
       },
       "rust": {
         "info": {
@@ -1898,14 +1898,14 @@
       "cellscript": {
         "info": {
           "exit": 12,
-          "group_cycles": 15248,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15179,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 504,
-        "tx_sha256": "264950e41b8dab1b7e5d6de8d61c8d27321cf4c15595b59679da22a88da4b28a"
+        "tx_sha256": "80fa02201a90d2e4132f648578d624936eb942c9b652a70eade8a77c08c8d8a7"
       },
       "rust": {
         "info": {
@@ -1925,14 +1925,14 @@
       "cellscript": {
         "info": {
           "exit": 12,
-          "group_cycles": 15248,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15179,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 504,
-        "tx_sha256": "56cbe84eab925a04a903e4f0fc4dba77968c2146ee309091d2e46c916c9dd725"
+        "tx_sha256": "92e1b30a744cf9c8073b35edf4926b85346a2e961f63b752f0e665543c898e43"
       },
       "rust": {
         "info": {
@@ -1952,14 +1952,14 @@
       "cellscript": {
         "info": {
           "exit": 12,
-          "group_cycles": 16216,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16173,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 508,
-        "tx_sha256": "a5de910d413b6e1c8df091e76fcba2555346383e12e12f4354ba94452524f75d"
+        "tx_sha256": "0af05e4d7c3a5ee0c3c77c238988e4e0c114e2968733cf7c4bc22d657988ab36"
       },
       "rust": {
         "info": {
@@ -1979,14 +1979,14 @@
       "cellscript": {
         "info": {
           "exit": 11,
-          "group_cycles": 16212,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16163,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 508,
-        "tx_sha256": "75bc2fc8933e763cd0bdb6856be52c722674689ecacd7b7b71eda4f2edc690be"
+        "tx_sha256": "f88da68b6dd56be369178874bcf747484c07aa7a6af7d93e8e9850d6dd185dc9"
       },
       "rust": {
         "info": {
@@ -2006,14 +2006,14 @@
       "cellscript": {
         "info": {
           "exit": 11,
-          "group_cycles": 16212,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16163,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 508,
-        "tx_sha256": "7b4e09f157aa36ed99cf54feefe88e8b96c65fe91fd6e5d2f18b71cbddac3c16"
+        "tx_sha256": "5c5158b1750e9d8b71a67290c7c7c28d0c514a110f70a68f788ae0bdfd772754"
       },
       "rust": {
         "info": {
@@ -2033,14 +2033,14 @@
       "cellscript": {
         "info": {
           "exit": 9,
-          "group_cycles": 13084,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 12964,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 508,
-        "tx_sha256": "37ddc648747d12e5310b041dce6dd057751956e884518fa3f3fda73d456aabb2"
+        "tx_sha256": "a5e9e957202a0228a55c4cade2bd1455cafdc5aae7499937baf16f2f3750d4aa"
       },
       "rust": {
         "info": {
@@ -2060,14 +2060,14 @@
       "cellscript": {
         "info": {
           "exit": 6,
-          "group_cycles": 11725,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 11586,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 504,
-        "tx_sha256": "7e92766be295566a654f097ef8a283789e49dc4b7e0ab95eb62d74b9a5dc1189"
+        "tx_sha256": "7a0289f3fa85f5014f302812b122dd48878326829c28f0e6fb3a62cce5bbe036"
       },
       "rust": {
         "info": {
@@ -2087,14 +2087,14 @@
       "cellscript": {
         "info": {
           "exit": 6,
-          "group_cycles": 11167,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 11022,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 499,
-        "tx_sha256": "8f17f6f17aaadc7451382e3cb7329c1878156875fc341b3f0f5d5fdd2b74ed2a"
+        "tx_sha256": "2b8e01029feaba37465b3b6551ca5ae5dd4e41621abc9a85b428428c7e186680"
       },
       "rust": {
         "info": {
@@ -2114,14 +2114,14 @@
       "cellscript": {
         "info": {
           "exit": 7,
-          "group_cycles": 11149,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 11007,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 501,
-        "tx_sha256": "3c3933852790e5ddc34739d3b27caabf108c71e41e4310c267a5d3ec5bcc2b26"
+        "tx_sha256": "c7f6f99ed7425deb84b8f199920488df826859b87c44112c63167faa4a51280f"
       },
       "rust": {
         "info": {
@@ -2141,14 +2141,14 @@
       "cellscript": {
         "info": {
           "exit": 8,
-          "group_cycles": 2268,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 2137,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2112,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 321,
-        "tx_sha256": "ae6541b26a05181d0c61059c1790e419e001b7a38f91779bc1a91828aefcb5bc"
+        "tx_sha256": "0e068e88478b306886aeaae8b7865a849e8394f0785a33f0e926f7ef34e46d94"
       },
       "rust": {
         "info": {
@@ -2168,14 +2168,14 @@
       "cellscript": {
         "info": {
           "exit": 0,
-          "group_cycles": 15251,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 15198,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 17358,
+        "transaction_cycles": 17305,
         "tx_bytes": 4627,
-        "tx_sha256": "a17b26d99e0e9e91e2ce6791270200bb8b37a595aba9171530090eb38328cdc0"
+        "tx_sha256": "00fbbee45cd44b6785419b06baa0e5513268d42c5d1d98f7da6730edb38efa1a"
       },
       "rust": {
         "info": {
@@ -2195,21 +2195,21 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 15088,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14464,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
           "exit": 0,
-          "group_cycles": 16610,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16138,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 33805,
+        "transaction_cycles": 32709,
         "tx_bytes": 586,
-        "tx_sha256": "263d78ee71888711e3b22db9b838917d474cac168fc0d9678907dbe373a71742"
+        "tx_sha256": "1b0f05838b30b7cf026c24773ff25284a53301e715108aed6bc48d123a2cb21a"
       },
       "original_index": {
         "index": {
@@ -2221,21 +2221,21 @@
         },
         "info": {
           "exit": 0,
-          "group_cycles": 16610,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 16138,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 52324,
+        "transaction_cycles": 51852,
         "tx_bytes": 586,
-        "tx_sha256": "9378544adfe7069b27733a119a481b2c800cbe37b75a0cfbad45f94905e95811"
+        "tx_sha256": "d228c16584e5d212aa9118e83e9ec490c807d18b86447caa43bd7abb60a59e0e"
       },
       "original_info": {
         "index": {
           "exit": 0,
-          "group_cycles": 15088,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 14464,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
@@ -2245,9 +2245,9 @@
           "stack_bytes": 1936,
           "touched_bytes": 561152
         },
-        "transaction_cycles": 54198,
+        "transaction_cycles": 53574,
         "tx_bytes": 586,
-        "tx_sha256": "11fa547580fb48a0076ff4570c980a71ab1faa2378319c11fcd898ab29fe708e"
+        "tx_sha256": "450b3d7ef147d59fd15ada1e50b0f08857e389c597d50de7066fa88c0c0ec0d7"
       },
       "rust": {
         "index": {
@@ -2274,21 +2274,21 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12313,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12246,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
           "exit": 0,
-          "group_cycles": 17611,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17587,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 32031,
+        "transaction_cycles": 31940,
         "tx_bytes": 634,
-        "tx_sha256": "381ea231bed045e3e8ab0bafd6e32ac1462fa6d3c387b783d923838dc3cb1657"
+        "tx_sha256": "852e5faf636bc749d731870dc1a871a96ec6b4b9b82aa5f95d69c4b676aecec0"
       },
       "original_index": {
         "index": {
@@ -2300,21 +2300,21 @@
         },
         "info": {
           "exit": 0,
-          "group_cycles": 17611,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17587,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
-        "transaction_cycles": 57943,
+        "transaction_cycles": 57919,
         "tx_bytes": 634,
-        "tx_sha256": "92db13bd48fc6b19354a006817e7fbdd757ca5c5eb6a302e8a72b633227458fc"
+        "tx_sha256": "426ed3b97d3da0c571b3a146153785e52d7aef39e28ee1a969cdf2018424c20a"
       },
       "original_info": {
         "index": {
           "exit": 0,
-          "group_cycles": 12313,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12246,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
@@ -2324,9 +2324,9 @@
           "stack_bytes": 1936,
           "touched_bytes": 561152
         },
-        "transaction_cycles": 59938,
+        "transaction_cycles": 59871,
         "tx_bytes": 634,
-        "tx_sha256": "42e6426c5e027e5fd86a4245bd064ad1a5d09935bd13dc6db1a5b5475389e2fd"
+        "tx_sha256": "cbf3992f33a4e49b49a473d98b507535666977432137a12864d32ea38a36526b"
       },
       "rust": {
         "index": {
@@ -2353,21 +2353,21 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12313,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12246,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
           "exit": 12,
-          "group_cycles": 17611,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17568,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "67669a4b4fd869fd36e602b3a918146d5cb743922c014e23397383936ad50ff5"
+        "tx_sha256": "b10c1d34f01a03bddcce775c0db31d14c912bad2a58c7849880f1739a4c18316"
       },
       "original_index": {
         "index": {
@@ -2379,21 +2379,21 @@
         },
         "info": {
           "exit": 12,
-          "group_cycles": 17611,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17568,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "ca58f3442cd5dce4d6242bba7878f8ca17b8e04c5e894337dcc1581492522828"
+        "tx_sha256": "c5b37d50cee2d312853b2d473ec706f65ad0c97df1b0699aef3bb7f82a7bae9a"
       },
       "original_info": {
         "index": {
           "exit": 0,
-          "group_cycles": 12313,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12246,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
@@ -2405,7 +2405,7 @@
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "208abdddf0c0c87e98fe80dba53424a642a4fcd924b3e6bc111d1afd6a30089b"
+        "tx_sha256": "06e80bc8fac21d84669da4aca10713029eff5b271f5e3802bb2137edd8d73931"
       },
       "rust": {
         "index": {
@@ -2432,21 +2432,21 @@
       "cellscript": {
         "index": {
           "exit": 0,
-          "group_cycles": 12313,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12246,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
           "exit": 9,
-          "group_cycles": 14479,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 14359,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "1221c12b63d0c1dd3bdc8dec1f612975724f7018e983d4d220d954553b937b2f"
+        "tx_sha256": "bc84eb7fc690c3c9c31cc39686dc30e0f818cce87934046b9281e251a20cbb2c"
       },
       "original_index": {
         "index": {
@@ -2458,21 +2458,21 @@
         },
         "info": {
           "exit": 9,
-          "group_cycles": 14479,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 14359,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "36df4a7ddf57fe2e9fee90334c5dde03a0e0825cac4c847668a6fddaf7959bcc"
+        "tx_sha256": "a9878c3da0c4e4d9f1ac6c7c062c8a38499f1fa4dbb7f46d069224d1ff73ee29"
       },
       "original_info": {
         "index": {
           "exit": 0,
-          "group_cycles": 12313,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12246,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
@@ -2484,7 +2484,7 @@
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "9116c9a9c76cfd7aa53c8ea8217d74edae1c5ae6971f59d991a9278b09c0248c"
+        "tx_sha256": "680dc6a3921676239cfe626949464919450a1bd56b4b7ee53c5191a8a78b43ab"
       },
       "rust": {
         "index": {
@@ -2511,21 +2511,21 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12316,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12221,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
           "exit": 0,
-          "group_cycles": 17611,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17587,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "43a83783135844e2c74bf0c42b67c9b8973e9c2c54f277c1acef17dbae6f3ff4"
+        "tx_sha256": "cfd2b0ef80932850b5cbfd58976a352bb07d6d9407afdcb587d28664067bb033"
       },
       "original_index": {
         "index": {
@@ -2537,21 +2537,21 @@
         },
         "info": {
           "exit": 0,
-          "group_cycles": 17611,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17587,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "ee68b185346bd1c2dfdf06677bf3d35bcfa6fe2860ad8bdd6f9776b9870b0e7f"
+        "tx_sha256": "08ed28a8b1bfcdf0e558ab6650b48720250a566dd95e9b7be61697d8d37e5c4c"
       },
       "original_info": {
         "index": {
           "exit": 10,
-          "group_cycles": 12316,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12221,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
@@ -2563,7 +2563,7 @@
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "3093b8bb1da066feb99118fcb73f26e5733594d07a952e33f59d5d53ee291690"
+        "tx_sha256": "4715d02efd24fd9a29f2a423097a98ed0742548725ab5462a72541dd55f90572"
       },
       "rust": {
         "index": {
@@ -2590,21 +2590,21 @@
       "cellscript": {
         "index": {
           "exit": 10,
-          "group_cycles": 12316,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12221,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
           "exit": 11,
-          "group_cycles": 17607,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17558,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "4bbd0865de6b9fdbf614a2dd8a3dc4f40ca4e76a130b5f954da5722afd187d6b"
+        "tx_sha256": "ec5ce43f9ba307c2db081a065780582c7f047d279a7a1c6cbc954ef65f417e89"
       },
       "original_index": {
         "index": {
@@ -2616,21 +2616,21 @@
         },
         "info": {
           "exit": 11,
-          "group_cycles": 17607,
-          "script_hash": "b0659c998b014a38043761db1a16294582be447eb2f2daf017dcadf74b928a8a",
+          "group_cycles": 17558,
+          "script_hash": "3ee02550d4495b3b0d48bc3cf0e9518f96bbdf7349e72d1068b284e25a98d7d3",
           "stack_bytes": 2144,
-          "touched_bytes": 16384
+          "touched_bytes": 12288
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "bc32ba0055f40cf54fd1de02d2d469d9236d0ca310ecb794623438419454f8d9"
+        "tx_sha256": "220a32465783a728f954870799ff8f65e9c8a86159b7f90a6ce6a246055430b7"
       },
       "original_info": {
         "index": {
           "exit": 10,
-          "group_cycles": 12316,
-          "script_hash": "327baa06f996a709cfdb7300722e5998b1ebb89b985cfbc45b7233f89c7a8416",
-          "stack_bytes": 2208,
+          "group_cycles": 12221,
+          "script_hash": "ccc79e2eae77b497f20f7264c3b8fd2226d0b0e88b1dc6e9ede7c714fca14aed",
+          "stack_bytes": 2192,
           "touched_bytes": 16384
         },
         "info": {
@@ -2642,7 +2642,7 @@
         },
         "transaction_cycles": null,
         "tx_bytes": 634,
-        "tx_sha256": "3ff1c7a422d3105ca7a1f96a8ba802b94638684a3482ca53006d36f5294b1825"
+        "tx_sha256": "ccb478e5718cc867a04f52f0cabd3010518f930436dfc0ac54c438dc54cbfc54"
       },
       "rust": {
         "index": {

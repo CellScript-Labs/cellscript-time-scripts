@@ -4,10 +4,10 @@ A disposable integration chain from [CKB 0.207.0](https://github.com/nervosnetwo
 
 | Index | Info | Creation cycles | Update cycles |
 | --- | --- | ---: | ---: |
-| Rust | Rust | 1,783,799 | 1,807,361 |
-| CellScript | CellScript | 1,751,178 | 1,756,604 |
-| Rust | CellScript | 1,768,963 | 1,742,672 |
-| CellScript | Rust | 1,760,699 | 1,756,579 |
+| Rust | Rust | 1,792,582 | 1,789,226 |
+| CellScript | CellScript | 1,744,388 | 1,723,066 |
+| Rust | CellScript | 1,780,033 | 1,787,446 |
+| CellScript | Rust | 1,763,920 | 1,775,238 |
 
 Each creation spends a 601 CKB funding output, uses its OutPoint as both Type arguments and creates two 300 CKB outputs. The index starts at 11 and the block value at 1. Each update spends the actual preceding pair with the second input since set to 2, rotates the index to 0 and advances the block to 2. The resulting capacities are 299 and 300 CKB. Each application fee is 1 CKB.
 
@@ -15,7 +15,7 @@ There is one original secp256k1-blake160 Lock group. Witness lengths are `[85, 4
 
 Six node dry-run controls per pairing reproduce a missing signature (−2), a modified extra witness (−31), an incorrect info slot (9), a wrong since (12), a wrong successor (10) and a modified continuation (−31). The Type controls carry fresh signatures. The signature controls use either an empty witness or a changed slot after signing. The 24 rejections stay outside the chain.
 
-The [independent replay](../node/src/receipts.rs) reconstructs prior outputs, checks transaction and block commitments, recovers the signer, and replays the Lock and Types. The sum of all three group costs must match the recorded transaction cycles. For example the native update costs 1,726,680 + 12,313 + 17,611 cycles. Fresh keys can change the signature cost. Compare the [individual Type measurements](VERIFICATION.md) to isolate each implementation.
+The [independent replay](../node/src/receipts.rs) reconstructs prior outputs, checks transaction and block commitments, recovers the signer, and replays the Lock and Types. The sum of all three group costs must match the recorded transaction cycles. Fresh keys can change the signature cost. Compare the [individual Type measurements](VERIFICATION.md) to isolate each implementation.
 
 ## Reproduction
 
